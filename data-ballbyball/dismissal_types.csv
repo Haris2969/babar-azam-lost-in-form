@@ -1,0 +1,73 @@
+format,era,dismissal_kind,count,pct_of_dismissals,total_dismissals
+Test,Before 2023,caught,43,58.11,74
+Test,Before 2023,caught and bowled,1,1.35,74
+Test,Before 2023,bowled,11,14.86,74
+Test,Before 2023,lbw,13,17.57,74
+Test,Before 2023,stumped,1,1.35,74
+Test,Before 2023,run out,5,6.76,74
+Test,Before 2023,caught (incl. caught & bowled),44,59.46,74
+Test,Before 2023,bowled+lbw,24,32.43,74
+Test,2023-2026,caught,23,57.5,40
+Test,2023-2026,caught and bowled,0,0.0,40
+Test,2023-2026,bowled,6,15.0,40
+Test,2023-2026,lbw,9,22.5,40
+Test,2023-2026,stumped,0,0.0,40
+Test,2023-2026,run out,2,5.0,40
+Test,2023-2026,caught (incl. caught & bowled),23,57.5,40
+Test,2023-2026,bowled+lbw,15,37.5,40
+Test,Career,caught,66,57.89,114
+Test,Career,caught and bowled,1,0.88,114
+Test,Career,bowled,17,14.91,114
+Test,Career,lbw,22,19.3,114
+Test,Career,stumped,1,0.88,114
+Test,Career,run out,7,6.14,114
+Test,Career,caught (incl. caught & bowled),67,58.77,114
+Test,Career,bowled+lbw,39,34.21,114
+ODI,Before 2023,caught,47,61.84,76
+ODI,Before 2023,caught and bowled,3,3.95,76
+ODI,Before 2023,bowled,12,15.79,76
+ODI,Before 2023,lbw,11,14.47,76
+ODI,Before 2023,stumped,0,0.0,76
+ODI,Before 2023,run out,3,3.95,76
+ODI,Before 2023,caught (incl. caught & bowled),50,65.79,76
+ODI,Before 2023,bowled+lbw,23,30.26,76
+ODI,2023-2026,caught,23,48.94,47
+ODI,2023-2026,caught and bowled,1,2.13,47
+ODI,2023-2026,bowled,12,25.53,47
+ODI,2023-2026,lbw,5,10.64,47
+ODI,2023-2026,stumped,5,10.64,47
+ODI,2023-2026,run out,1,2.13,47
+ODI,2023-2026,caught (incl. caught & bowled),24,51.06,47
+ODI,2023-2026,bowled+lbw,17,36.17,47
+ODI,Career,caught,70,56.91,123
+ODI,Career,caught and bowled,4,3.25,123
+ODI,Career,bowled,24,19.51,123
+ODI,Career,lbw,16,13.01,123
+ODI,Career,stumped,5,4.07,123
+ODI,Career,run out,4,3.25,123
+ODI,Career,caught (incl. caught & bowled),74,60.16,123
+ODI,Career,bowled+lbw,40,32.52,123
+T20I,Before 2023,caught,53,67.09,79
+T20I,Before 2023,caught and bowled,2,2.53,79
+T20I,Before 2023,bowled,11,13.92,79
+T20I,Before 2023,lbw,5,6.33,79
+T20I,Before 2023,stumped,2,2.53,79
+T20I,Before 2023,run out,6,7.59,79
+T20I,Before 2023,caught (incl. caught & bowled),55,69.62,79
+T20I,Before 2023,bowled+lbw,16,20.25,79
+T20I,2023-2026,caught,24,64.86,37
+T20I,2023-2026,caught and bowled,0,0.0,37
+T20I,2023-2026,bowled,6,16.22,37
+T20I,2023-2026,lbw,6,16.22,37
+T20I,2023-2026,stumped,1,2.7,37
+T20I,2023-2026,run out,0,0.0,37
+T20I,2023-2026,caught (incl. caught & bowled),24,64.86,37
+T20I,2023-2026,bowled+lbw,12,32.43,37
+T20I,Career,caught,77,66.38,116
+T20I,Career,caught and bowled,2,1.72,116
+T20I,Career,bowled,17,14.66,116
+T20I,Career,lbw,11,9.48,116
+T20I,Career,stumped,3,2.59,116
+T20I,Career,run out,6,5.17,116
+T20I,Career,caught (incl. caught & bowled),79,68.1,116
+T20I,Career,bowled+lbw,28,24.14,116

@@ -1,0 +1,103 @@
+format,era,opposition,innings,not_outs,runs,balls,average,strike_rate,hundreds,fifties,small_sample_flag
+Test,Before 2023,Australia,19,1,799,1520,44.39,52.57,2,4,
+Test,Before 2023,Bangladesh,4,1,242,390,80.67,62.05,1,1,yes (<5 innings)
+Test,Before 2023,England,12,2,611,996,61.1,61.35,1,6,
+Test,Before 2023,Ireland,2,0,73,139,36.5,52.52,0,1,yes (<5 innings)
+Test,Before 2023,New Zealand,11,2,584,1141,64.89,51.18,2,3,
+Test,Before 2023,South Africa,10,0,343,492,34.3,69.72,0,3,
+Test,Before 2023,Sri Lanka,11,2,572,1005,63.56,56.92,3,3,
+Test,Before 2023,West Indies,12,1,419,943,38.09,44.43,0,5,
+Test,Before 2023,Zimbabwe,2,0,2,9,1.0,22.22,0,0,yes (<5 innings)
+Test,2023-2026,Australia,6,0,126,269,21.0,46.84,0,0,
+Test,2023-2026,Bangladesh,6,0,179,283,29.83,63.25,0,1,
+Test,2023-2026,England,6,0,132,225,22.0,58.67,0,1,
+Test,2023-2026,New Zealand,2,0,51,82,25.5,62.2,0,0,yes (<5 innings)
+Test,2023-2026,South Africa,8,0,324,576,40.5,56.25,0,4,
+Test,2023-2026,Sri Lanka,6,0,168,234,28.0,71.79,0,1,
+Test,2023-2026,West Indies,8,2,238,425,39.67,56.0,0,2,
+Test,Career,Australia,25,1,925,1789,38.54,51.7,2,4,
+Test,Career,Bangladesh,10,1,421,673,46.78,62.56,1,2,
+Test,Career,England,18,2,743,1221,46.44,60.85,1,7,
+Test,Career,Ireland,2,0,73,139,36.5,52.52,0,1,yes (<5 innings)
+Test,Career,New Zealand,13,2,635,1223,57.73,51.92,2,3,
+Test,Career,South Africa,18,0,667,1068,37.06,62.45,0,7,
+Test,Career,Sri Lanka,17,2,740,1239,49.33,59.73,3,4,
+Test,Career,West Indies,20,3,657,1368,38.65,48.03,0,7,
+Test,Career,Zimbabwe,2,0,2,9,1.0,22.22,0,0,yes (<5 innings)
+ODI,Before 2023,Australia,9,1,588,641,73.5,91.73,3,2,
+ODI,Before 2023,Bangladesh,2,0,97,101,48.5,96.04,0,1,yes (<5 innings)
+ODI,Before 2023,England,19,2,816,838,48.0,97.37,2,5,
+ODI,Before 2023,Hong Kong,1,0,33,36,33.0,91.67,0,0,yes (<5 innings)
+ODI,Before 2023,India,5,0,158,208,31.6,75.96,0,0,
+ODI,Before 2023,Ireland,1,0,29,29,29.0,100.0,0,0,yes (<5 innings)
+ODI,Before 2023,Netherlands,3,0,222,275,74.0,80.73,0,3,yes (<5 innings)
+ODI,Before 2023,New Zealand,11,1,415,507,41.5,81.85,1,3,
+ODI,Before 2023,South Africa,10,2,523,584,65.38,89.55,1,3,
+ODI,Before 2023,Sri Lanka,9,1,496,602,62.0,82.39,3,1,
+ODI,Before 2023,West Indies,10,1,717,774,79.67,92.64,5,1,
+ODI,Before 2023,Zimbabwe,8,4,459,457,114.75,100.44,2,2,
+ODI,2023-2026,Australia,7,2,223,302,44.6,73.84,0,1,
+ODI,2023-2026,Bangladesh,2,0,26,38,13.0,68.42,0,0,yes (<5 innings)
+ODI,2023-2026,England,3,0,82,109,27.33,75.23,0,0,yes (<5 innings)
+ODI,2023-2026,India,3,0,83,108,27.67,76.85,0,1,yes (<5 innings)
+ODI,2023-2026,Nepal,1,0,151,131,151.0,115.27,1,0,yes (<5 innings)
+ODI,2023-2026,Netherlands,1,0,5,18,5.0,27.78,0,0,yes (<5 innings)
+ODI,2023-2026,New Zealand,15,1,723,859,51.64,84.17,1,8,
+ODI,2023-2026,South Africa,8,0,266,345,33.25,77.1,0,3,
+ODI,2023-2026,Sri Lanka,8,1,278,367,39.71,75.75,1,0,
+ODI,2023-2026,West Indies,3,0,56,90,18.67,62.22,0,0,yes (<5 innings)
+ODI,Career,Australia,16,3,811,943,62.38,86.0,3,3,
+ODI,Career,Bangladesh,4,0,123,139,30.75,88.49,0,1,yes (<5 innings)
+ODI,Career,England,22,2,898,947,44.9,94.83,2,5,
+ODI,Career,Hong Kong,1,0,33,36,33.0,91.67,0,0,yes (<5 innings)
+ODI,Career,India,8,0,241,316,30.12,76.27,0,1,
+ODI,Career,Ireland,1,0,29,29,29.0,100.0,0,0,yes (<5 innings)
+ODI,Career,Nepal,1,0,151,131,151.0,115.27,1,0,yes (<5 innings)
+ODI,Career,Netherlands,4,0,227,293,56.75,77.47,0,3,yes (<5 innings)
+ODI,Career,New Zealand,26,2,1138,1366,47.42,83.31,2,11,
+ODI,Career,South Africa,18,2,789,929,49.31,84.93,1,6,
+ODI,Career,Sri Lanka,17,2,774,969,51.6,79.88,4,1,
+ODI,Career,West Indies,13,1,773,864,64.42,89.47,5,1,
+ODI,Career,Zimbabwe,8,4,459,457,114.75,100.44,2,2,
+T20I,Before 2023,Australia,8,2,383,302,63.83,126.82,0,5,
+T20I,Before 2023,Bangladesh,8,1,195,184,27.86,105.98,0,2,
+T20I,Before 2023,England,15,3,592,420,49.33,140.95,1,4,
+T20I,Before 2023,Hong Kong,1,0,9,8,9.0,112.5,0,0,yes (<5 innings)
+T20I,Before 2023,ICC World XI,3,0,179,121,59.67,147.93,0,1,yes (<5 innings)
+T20I,Before 2023,India,4,1,92,72,30.67,127.78,0,1,yes (<5 innings)
+T20I,Before 2023,Namibia,1,0,70,49,70.0,142.86,0,1,yes (<5 innings)
+T20I,Before 2023,Netherlands,1,0,4,5,4.0,80.0,0,0,yes (<5 innings)
+T20I,Before 2023,New Zealand,11,2,412,338,45.78,121.89,0,4,
+T20I,Before 2023,Scotland,1,0,66,47,66.0,140.43,0,1,yes (<5 innings)
+T20I,Before 2023,South Africa,11,0,416,292,37.82,142.47,1,2,
+T20I,Before 2023,Sri Lanka,8,1,114,128,16.29,89.06,0,0,
+T20I,Before 2023,West Indies,14,3,540,424,49.09,127.36,0,5,
+T20I,Before 2023,Zimbabwe,6,0,232,187,38.67,124.06,0,3,
+T20I,2023-2026,Australia,6,1,123,94,24.6,130.85,0,1,
+T20I,2023-2026,Canada,1,0,33,33,33.0,100.0,0,0,yes (<5 innings)
+T20I,2023-2026,England,3,0,93,72,31.0,129.17,0,0,yes (<5 innings)
+T20I,2023-2026,India,2,0,18,17,9.0,105.88,0,0,yes (<5 innings)
+T20I,2023-2026,Ireland,4,1,164,123,54.67,133.33,0,2,yes (<5 innings)
+T20I,2023-2026,Netherlands,1,0,15,18,15.0,83.33,0,0,yes (<5 innings)
+T20I,2023-2026,New Zealand,13,1,468,329,39.0,142.25,1,4,
+T20I,2023-2026,South Africa,5,1,110,91,27.5,120.88,0,1,
+T20I,2023-2026,Sri Lanka,3,1,53,58,26.5,91.38,0,0,yes (<5 innings)
+T20I,2023-2026,United States of America,2,0,90,75,45.0,120.0,0,0,yes (<5 innings)
+T20I,2023-2026,Zimbabwe,2,0,74,55,37.0,134.55,0,1,yes (<5 innings)
+T20I,Career,Australia,14,3,506,396,46.0,127.78,0,6,
+T20I,Career,Bangladesh,8,1,195,184,27.86,105.98,0,2,
+T20I,Career,Canada,1,0,33,33,33.0,100.0,0,0,yes (<5 innings)
+T20I,Career,England,18,3,685,492,45.67,139.23,1,4,
+T20I,Career,Hong Kong,1,0,9,8,9.0,112.5,0,0,yes (<5 innings)
+T20I,Career,ICC World XI,3,0,179,121,59.67,147.93,0,1,yes (<5 innings)
+T20I,Career,India,6,1,110,89,22.0,123.6,0,1,
+T20I,Career,Ireland,4,1,164,123,54.67,133.33,0,2,yes (<5 innings)
+T20I,Career,Namibia,1,0,70,49,70.0,142.86,0,1,yes (<5 innings)
+T20I,Career,Netherlands,2,0,19,23,9.5,82.61,0,0,yes (<5 innings)
+T20I,Career,New Zealand,24,3,880,667,41.9,131.93,1,8,
+T20I,Career,Scotland,1,0,66,47,66.0,140.43,0,1,yes (<5 innings)
+T20I,Career,South Africa,16,1,526,383,35.07,137.34,1,3,
+T20I,Career,Sri Lanka,11,2,167,186,18.56,89.78,0,0,
+T20I,Career,United States of America,2,0,90,75,45.0,120.0,0,0,yes (<5 innings)
+T20I,Career,West Indies,14,3,540,424,49.09,127.36,0,5,
+T20I,Career,Zimbabwe,8,0,306,242,38.25,126.45,0,4,

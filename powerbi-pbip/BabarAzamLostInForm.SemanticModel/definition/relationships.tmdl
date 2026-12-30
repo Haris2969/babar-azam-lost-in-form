@@ -1,0 +1,7 @@
+relationship aae70f29-e77f-423d-9d7f-a7ebe226aa76
+	fromColumn: FactBattingYear.format
+	toColumn: DimFormat.format
+
+relationship 16f462d8-805b-493f-8c03-1c16d11ddf9c
+	fromColumn: FactBattingYear.year
+	toColumn: DimYear.year

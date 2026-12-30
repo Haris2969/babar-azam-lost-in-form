@@ -1,0 +1,180 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
+  "name": "7b7c1108bdae4b27a0dc",
+  "position": {
+    "x": 650,
+    "y": 232,
+    "z": 0,
+    "width": 606,
+    "height": 300,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimFormat"
+                    }
+                  },
+                  "Property": "format"
+                }
+              },
+              "queryRef": "DimFormat.format",
+              "nativeQueryRef": "format",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Total Runs"
+                }
+              },
+              "queryRef": "_Measures.Total Runs",
+              "nativeQueryRef": "Total Runs",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Before 2023"
+                }
+              },
+              "queryRef": "_Measures.Avg Before 2023",
+              "nativeQueryRef": "Avg Before 2023",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Since 2023"
+                }
+              },
+              "queryRef": "_Measures.Avg Since 2023",
+              "nativeQueryRef": "Avg Since 2023",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "SR Before 2023"
+                }
+              },
+              "queryRef": "_Measures.SR Before 2023",
+              "nativeQueryRef": "SR Before 2023",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "SR Since 2023"
+                }
+              },
+              "queryRef": "_Measures.SR Since 2023",
+              "nativeQueryRef": "SR Since 2023",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Centuries Before 2023"
+                }
+              },
+              "queryRef": "_Measures.Centuries Before 2023",
+              "nativeQueryRef": "Centuries Before 2023",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Centuries Since 2023"
+                }
+              },
+              "queryRef": "_Measures.Centuries Since 2023",
+              "nativeQueryRef": "Centuries Since 2023",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Format summary'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+format,era,band,innings,balls,runs,strike_rate,dismissals,dismissals_pct_of_innings,balls_per_dismissal,runs_per_dismissal,dot_pct,boundary_run_pct
+Test,Before 2023,First 10 balls faced,83,761,314,41.26,13,15.66,58.54,24.15,82.26,56.69
+Test,2023-2026,First 10 balls faced,42,401,226,56.36,6,14.29,66.83,37.67,74.56,61.95
+Test,Career,First 10 balls faced,125,1162,540,46.47,19,15.2,61.16,28.42,79.6,58.89
+ODI,Before 2023,First 10 balls faced,88,835,559,66.95,7,7.95,119.29,79.86,64.19,48.66
+ODI,2023-2026,First 10 balls faced,51,486,304,62.55,4,7.84,121.5,76.0,69.75,52.63
+ODI,Career,First 10 balls faced,139,1321,863,65.33,11,7.91,120.09,78.45,66.24,50.06
+T20I,Before 2023,First 10 balls faced,92,829,940,113.39,23,25.0,36.04,40.87,42.82,57.02
+T20I,2023-2026,First 10 balls faced,42,349,373,106.88,13,30.95,26.85,28.69,47.28,57.37
+T20I,Career,First 10 balls faced,134,1178,1313,111.46,36,26.87,32.72,36.47,44.14,57.12

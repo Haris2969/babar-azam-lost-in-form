@@ -1,0 +1,34 @@
+table DimYear
+	lineageTag: f6e48564-55a8-45dc-bac9-b7c0821b2ce8
+	column year
+		dataType: int64
+		formatString: #,0
+		sourceColumn: year
+		summarizeBy: none
+		lineageTag: c0049655-dd88-4f73-a443-181332817442
+	column era
+		dataType: text
+		sourceColumn: era
+		summarizeBy: none
+		lineageTag: 07d2d36d-7572-49a2-8730-6864ab597000
+	partition DimYear = m
+		mode: import
+		source =
+			let
+			    Source = #table(type table [year = Int64.Type, era = type text], {
+			        {2015, "Before 2023"},
+			        {2016, "Before 2023"},
+			        {2017, "Before 2023"},
+			        {2018, "Before 2023"},
+			        {2019, "Before 2023"},
+			        {2020, "Before 2023"},
+			        {2021, "Before 2023"},
+			        {2022, "Before 2023"},
+			        {2023, "2023-2026"},
+			        {2024, "2023-2026"},
+			        {2025, "2023-2026"},
+			        {2026, "2023-2026"}
+			    })
+			in
+			    Source
+	annotation PBI_ResultType = Table

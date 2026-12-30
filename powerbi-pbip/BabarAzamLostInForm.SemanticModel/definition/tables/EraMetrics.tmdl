@@ -1,0 +1,203 @@
+table EraMetrics
+	lineageTag: fb0566f7-f980-49b4-ac56-c4761a5cc5a4
+	column format
+		dataType: text
+		sourceColumn: format
+		summarizeBy: none
+		lineageTag: e10b2739-441c-48df-827f-f709ffd5da8c
+	column era
+		dataType: text
+		sourceColumn: era
+		summarizeBy: none
+		lineageTag: 3005f88b-621c-4d46-bb79-3d4da39ce7e0
+	column metric
+		dataType: text
+		sourceColumn: metric
+		summarizeBy: none
+		lineageTag: a6879ff1-5a77-4d61-832f-d716ecc7d943
+	column value
+		dataType: double
+		formatString: 0.00
+		sourceColumn: value
+		summarizeBy: none
+		lineageTag: f55b44b1-744f-4685-87eb-0f067f7f9e5a
+	measure 'Dot %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Dot %")
+		formatString: 0.0
+		lineageTag: b65c2e28-4878-418a-a1c5-eb7a3de654b1
+	measure 'Rotation %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Rotation %")
+		formatString: 0.0
+		lineageTag: a4d34f80-56fb-41ad-a1e6-cf67500bc627
+	measure 'Singles %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Singles %")
+		formatString: 0.0
+		lineageTag: 1d7aeeae-11dd-40f9-a585-bd121011dd5c
+	measure 'Non-Boundary SR' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Non-Boundary SR")
+		formatString: 0.0
+		lineageTag: ce0e0cdf-2df1-4669-97b1-80db433eef82
+	measure 'Boundary Run %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Boundary Run %")
+		formatString: 0.0
+		lineageTag: 11fa73c4-55cd-4d11-9930-0fa071717bcb
+	measure 'Balls per Boundary' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Balls per Boundary")
+		formatString: 0.0
+		lineageTag: f3554830-2ff4-4920-af3e-a3990770e7b9
+	measure 'Bowled LBW %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Bowled LBW %")
+		formatString: 0.0
+		lineageTag: d9943357-4f53-4f6e-9597-773d0925afc4
+	measure 'Caught %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Caught %")
+		formatString: 0.0
+		lineageTag: 9e08205a-ce5a-4d7f-ab0a-9a8ed5070ca3
+	measure 'Duck %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Duck %")
+		formatString: 0.0
+		lineageTag: c69d40a4-02a6-48b5-8011-00c9c41ef5ed
+	measure 'Under 30 %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Under 30 %")
+		formatString: 0.0
+		lineageTag: 2406ae97-e6a8-42ff-b4c0-7410e795fb39
+	measure 'Conversion % (era)' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Conversion % (era)")
+		formatString: 0.0
+		lineageTag: 5c035835-1083-4640-8e37-0a7644a06389
+	measure 'Fifty-Plus %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Fifty-Plus %")
+		formatString: 0.0
+		lineageTag: cc698420-7b0b-42ac-b4e5-9dddf2fc5678
+	measure 'First-10 Out %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "First-10 Out %")
+		formatString: 0.0
+		lineageTag: dffc4eb5-34dd-4a7b-b1d7-122a8ecf84e8
+	measure 'Median Score' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Median Score")
+		formatString: 0.0
+		lineageTag: 7c150501-4901-7f67-0d1d-bd4b23ca6b87
+	measure 'Q1 Score' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Q1 Score")
+		formatString: 0.0
+		lineageTag: 755f3007-dd62-63d0-5c3f-986b0fe2eac8
+	measure 'Q3 Score' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Q3 Score")
+		formatString: 0.0
+		lineageTag: 64d24ddb-3b40-0b4a-e5bd-fa55026ac8ba
+	measure 'Rolling-10 Avg (era end)' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Rolling-10 Avg (era end)")
+		formatString: 0.0
+		lineageTag: aa4e8af5-8ff6-3616-c54d-9c9410db86be
+	measure 'Balls per Dismissal (era)' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Balls per Dismissal (era)")
+		formatString: 0.0
+		lineageTag: 540c7c77-7714-4ddf-3d29-54ed732422c2
+	measure 'Coverage %' = CALCULATE(SUM(EraMetrics[value]), EraMetrics[metric] = "Coverage %")
+		formatString: 0.0
+		lineageTag: d91981e1-a30d-22fe-b234-e6a214c315d7
+	partition EraMetrics = m
+		mode: import
+		source =
+			let
+			    Source = #table(type table [format = type text, era = type text, metric = type text, value = type number], {
+			        {"Test", "Before 2023", "Dot %", 72.3},
+			        {"Test", "2023-2026", "Dot %", 71.68},
+			        {"ODI", "Before 2023", "Dot %", 46.63},
+			        {"ODI", "2023-2026", "Dot %", 55.09},
+			        {"T20I", "Before 2023", "Dot %", 30.93},
+			        {"T20I", "2023-2026", "Dot %", 33.89},
+			        {"Test", "Before 2023", "Rotation %", 20.96},
+			        {"Test", "2023-2026", "Rotation %", 20.3},
+			        {"ODI", "Before 2023", "Rotation %", 44.26},
+			        {"ODI", "2023-2026", "Rotation %", 35.99},
+			        {"T20I", "Before 2023", "Rotation %", 53.51},
+			        {"T20I", "2023-2026", "Rotation %", 50.36},
+			        {"Test", "Before 2023", "Singles %", 15.9},
+			        {"Test", "2023-2026", "Singles %", 16.24},
+			        {"ODI", "Before 2023", "Singles %", 37.35},
+			        {"ODI", "2023-2026", "Singles %", 30.25},
+			        {"T20I", "Before 2023", "Singles %", 45.36},
+			        {"T20I", "2023-2026", "Singles %", 42.07},
+			        {"Test", "Before 2023", "Non-Boundary SR", 29.36},
+			        {"Test", "2023-2026", "Non-Boundary SR", 27.62},
+			        {"ODI", "Before 2023", "Non-Boundary SR", 57.2},
+			        {"ODI", "2023-2026", "Non-Boundary SR", 46.71},
+			        {"T20I", "Before 2023", "Non-Boundary SR", 73.53},
+			        {"T20I", "2023-2026", "Non-Boundary SR", 70.48},
+			        {"Test", "Before 2023", "Boundary Run %", 50.15},
+			        {"Test", "2023-2026", "Boundary Run %", 56.32},
+			        {"ODI", "Before 2023", "Boundary Run %", 42.3},
+			        {"ODI", "2023-2026", "Boundary Run %", 46.8},
+			        {"T20I", "Before 2023", "Boundary Run %", 51.57},
+			        {"T20I", "2023-2026", "Boundary Run %", 53.83},
+			        {"Test", "Before 2023", "Balls per Boundary", 14.88},
+			        {"Test", "2023-2026", "Balls per Boundary", 12.46},
+			        {"ODI", "Before 2023", "Balls per Boundary", 11.01},
+			        {"ODI", "2023-2026", "Balls per Boundary", 11.22},
+			        {"T20I", "Before 2023", "Balls per Boundary", 6.43},
+			        {"T20I", "2023-2026", "Balls per Boundary", 6.35},
+			        {"Test", "Before 2023", "Bowled LBW %", 32.43},
+			        {"Test", "2023-2026", "Bowled LBW %", 37.5},
+			        {"ODI", "Before 2023", "Bowled LBW %", 30.26},
+			        {"ODI", "2023-2026", "Bowled LBW %", 36.17},
+			        {"T20I", "Before 2023", "Bowled LBW %", 20.25},
+			        {"T20I", "2023-2026", "Bowled LBW %", 32.43},
+			        {"Test", "Before 2023", "Caught %", 59.46},
+			        {"Test", "2023-2026", "Caught %", 57.5},
+			        {"ODI", "Before 2023", "Caught %", 65.79},
+			        {"ODI", "2023-2026", "Caught %", 51.06},
+			        {"T20I", "Before 2023", "Caught %", 69.62},
+			        {"T20I", "2023-2026", "Caught %", 64.86},
+			        {"Test", "Before 2023", "Duck %", 8.43},
+			        {"Test", "2023-2026", "Duck %", 2.38},
+			        {"ODI", "Before 2023", "Duck %", 3.41},
+			        {"ODI", "2023-2026", "Duck %", 3.92},
+			        {"T20I", "Before 2023", "Duck %", 4.35},
+			        {"T20I", "2023-2026", "Duck %", 11.9},
+			        {"Test", "Before 2023", "Under 30 %", 49.4},
+			        {"Test", "2023-2026", "Under 30 %", 59.52},
+			        {"ODI", "Before 2023", "Under 30 %", 34.09},
+			        {"ODI", "2023-2026", "Under 30 %", 52.94},
+			        {"T20I", "Before 2023", "Under 30 %", 48.91},
+			        {"T20I", "2023-2026", "Under 30 %", 52.38},
+			        {"Test", "Before 2023", "Conversion % (era)", 25.71},
+			        {"Test", "2023-2026", "Conversion % (era)", 0.0},
+			        {"ODI", "Before 2023", "Conversion % (era)", 43.59},
+			        {"ODI", "2023-2026", "Conversion % (era)", 15.79},
+			        {"T20I", "Before 2023", "Conversion % (era)", 6.25},
+			        {"T20I", "2023-2026", "Conversion % (era)", 10.0},
+			        {"Test", "Before 2023", "Fifty-Plus %", 42.17},
+			        {"Test", "2023-2026", "Fifty-Plus %", 21.43},
+			        {"ODI", "Before 2023", "Fifty-Plus %", 43.33},
+			        {"ODI", "2023-2026", "Fifty-Plus %", 34.55},
+			        {"T20I", "Before 2023", "Fifty-Plus %", 34.04},
+			        {"T20I", "2023-2026", "Fifty-Plus %", 23.81},
+			        {"Test", "Before 2023", "First-10 Out %", 15.66},
+			        {"Test", "2023-2026", "First-10 Out %", 14.29},
+			        {"ODI", "Before 2023", "First-10 Out %", 7.95},
+			        {"ODI", "2023-2026", "First-10 Out %", 7.84},
+			        {"T20I", "Before 2023", "First-10 Out %", 25.0},
+			        {"T20I", "2023-2026", "First-10 Out %", 30.95},
+			        {"Test", "Before 2023", "Median Score", 30.0},
+			        {"Test", "Before 2023", "Q1 Score", 8.0},
+			        {"Test", "Before 2023", "Q3 Score", 70.0},
+			        {"Test", "Before 2023", "Rolling-10 Avg (era end)", 62.0},
+			        {"Test", "Before 2023", "Balls per Dismissal (era)", 89.7},
+			        {"Test", "Before 2023", "Coverage %", 100.0},
+			        {"Test", "2023-2026", "Median Score", 24.0},
+			        {"Test", "2023-2026", "Q1 Score", 8.75},
+			        {"Test", "2023-2026", "Q3 Score", 41.75},
+			        {"Test", "2023-2026", "Rolling-10 Avg (era end)", 44.9},
+			        {"Test", "2023-2026", "Balls per Dismissal (era)", 52.4},
+			        {"Test", "2023-2026", "Coverage %", 100.0},
+			        {"ODI", "Before 2023", "Median Score", 40.5},
+			        {"ODI", "Before 2023", "Q1 Score", 19.0},
+			        {"ODI", "Before 2023", "Q3 Score", 83.25},
+			        {"ODI", "Before 2023", "Rolling-10 Avg (era end)", 93.0},
+			        {"ODI", "Before 2023", "Balls per Dismissal (era)", 66.6},
+			        {"ODI", "Before 2023", "Coverage %", 97.6},
+			        {"ODI", "2023-2026", "Median Score", 29.0},
+			        {"ODI", "2023-2026", "Q1 Score", 10.5},
+			        {"ODI", "2023-2026", "Q3 Score", 51.0},
+			        {"ODI", "2023-2026", "Rolling-10 Avg (era end)", 42.1},
+			        {"ODI", "2023-2026", "Balls per Dismissal (era)", 51.3},
+			        {"ODI", "2023-2026", "Coverage %", 91.0},
+			        {"T20I", "Before 2023", "Median Score", 30.5},
+			        {"T20I", "Before 2023", "Q1 Score", 9.75},
+			        {"T20I", "Before 2023", "Q3 Score", 52.25},
+			        {"T20I", "Before 2023", "Rolling-10 Avg (era end)", 21.5},
+			        {"T20I", "Before 2023", "Balls per Dismissal (era)", 32.4},
+			        {"T20I", "Before 2023", "Coverage %", 98.5},
+			        {"T20I", "2023-2026", "Median Score", 24.5},
+			        {"T20I", "2023-2026", "Q1 Score", 6.0},
+			        {"T20I", "2023-2026", "Q3 Score", 45.5},
+			        {"T20I", "2023-2026", "Rolling-10 Avg (era end)", 34.8},
+			        {"T20I", "2023-2026", "Balls per Dismissal (era)", 26.1},
+			        {"T20I", "2023-2026", "Coverage %", 100.0}
+			    })
+			in
+			    Source
+annotation PBI_ResultType = Table

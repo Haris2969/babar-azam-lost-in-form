@@ -1,0 +1,29 @@
+table Splits
+	lineageTag: c75836dd-d40b-45bc-bcf6-787147941fbd
+	column label
+		dataType: text
+		sourceColumn: label
+		summarizeBy: none
+		lineageTag: bd7e04cf-9727-408b-8813-aa46845c6988
+	column value
+		dataType: double
+		formatString: 0.00
+		sourceColumn: value
+		summarizeBy: none
+		lineageTag: 1f7b9e01-385b-451b-ba41-821417dd7bda
+	measure 'Split Value' = SUM(Splits[value])
+		formatString: 0.00
+		lineageTag: 193db311-6455-4400-bc48-583613988de6
+	partition Splits = m
+		mode: import
+		source =
+			let
+			    Source = #table(type table [label = type text, value = type number], {
+			        {"Test vs spin (career)", 54.17},
+			        {"Test vs pace (career)", 38.61},
+			        {"Test vs pace since 2024", 29.71},
+			        {"ODI SR vs spin", 68.45}
+			    })
+			in
+			    Source
+	annotation PBI_ResultType = Table

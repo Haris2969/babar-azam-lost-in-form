@@ -1,0 +1,144 @@
+table _Measures
+	lineageTag: 3c8f4b46-3141-45b5-b76b-e68500719110
+	column _dummy
+		dataType: text
+		isHidden
+		sourceColumn: _dummy
+		summarizeBy: none
+		lineageTag: 6848d18d-5f70-42dc-9f6d-cf00b902e5e7
+	measure 'Total Runs' = SUM(FactBattingYear[runs])
+		formatString: #,0
+		lineageTag: 4970e6d0-0843-4e08-a7d7-d3eb1e3ea7f5
+	measure Dismissals = SUM(FactBattingYear[innings]) - SUM(FactBattingYear[not_outs])
+		formatString: #,0
+		lineageTag: 3ec2eefc-db83-4139-a856-e87f8585d4eb
+	measure 'Batting Average' = DIVIDE([Total Runs], [Dismissals])
+		formatString: 0.00
+		lineageTag: f2a5578a-05aa-4d2b-a5d5-db7120fb32fd
+	measure 'Strike Rate' = DIVIDE(100 * [Total Runs], SUM(FactBattingYear[balls]))
+		formatString: 0.00
+		lineageTag: 5387fe1e-ad64-4bb7-a09e-bf93d0eef90b
+	measure Centuries = SUM(FactBattingYear[centuries])
+		formatString: #,0
+		lineageTag: 110c15b1-6b5b-474c-b09d-3a870775c92d
+	measure Fifties = SUM(FactBattingYear[fifties])
+		formatString: #,0
+		lineageTag: b3c40cbc-0554-4711-b678-0f3dc42086da
+	measure 'Runs Since 2023' = CALCULATE([Total Runs], DimYear[year] >= 2023)
+		formatString: #,0
+		lineageTag: f555b1b5-977e-4b58-bb95-88bd11d29723
+	measure 'Avg Before 2023' = CALCULATE([Batting Average], DimYear[year] < 2023)
+		formatString: 0.00
+		lineageTag: cc9d0169-8cff-4b78-855a-ae57724c6905
+	measure 'Avg Since 2023' = CALCULATE([Batting Average], DimYear[year] >= 2023)
+		formatString: 0.00
+		lineageTag: 12d52f99-b7c7-45bd-bb77-d12444c8b5b4
+	measure 'Avg Drop' = [Avg Since 2023] - [Avg Before 2023]
+		formatString: 0.00
+		lineageTag: 946cff90-bee6-4197-8bb8-e84cfb28f215
+	measure 'Conversion %' = DIVIDE([Centuries], [Centuries] + [Fifties])
+		formatString: 0.0%
+		lineageTag: d9dfbcb7-b31b-44d1-a014-8fc006eca9d4
+	measure 'Conversion Before 2023' = CALCULATE([Conversion %], DimYear[year] < 2023)
+		formatString: 0.0%
+		lineageTag: 46b6786f-b413-4d8d-a3fa-0277b578c656
+	measure 'Conversion Since 2023' = CALCULATE([Conversion %], DimYear[year] >= 2023)
+		formatString: 0.0%
+		lineageTag: d5b3b5e8-77b5-4570-8352-c2317bfb2849
+	measure 'SR Before 2023' = CALCULATE([Strike Rate], DimYear[year] < 2023)
+		formatString: 0.00
+		lineageTag: 2d61c4f6-313b-430b-8eec-8b6f5ca8db04
+	measure 'SR Since 2023' = CALCULATE([Strike Rate], DimYear[year] >= 2023)
+		formatString: 0.00
+		lineageTag: e7128540-81c8-49b4-8963-b2916d7ca099
+	measure 'Avg Drop %' = DIVIDE([Avg Drop], [Avg Before 2023])
+		formatString: 0.0%
+		lineageTag: f9cfd596-99ae-4131-9cc8-4ab359b863db
+	measure 'Centuries Before 2023' = CALCULATE([Centuries], DimYear[year] < 2023)
+		formatString: #,0
+		lineageTag: a6c7e178-bc37-4c5e-b71a-817d94672e61
+	measure 'Centuries Since 2023' = CALCULATE([Centuries], DimYear[year] >= 2023)
+		formatString: #,0
+		lineageTag: 8e14d3e7-1d71-474f-a3a4-dd9cdb0c9d77
+	measure 'SR Change %' = DIVIDE([SR Since 2023] - [SR Before 2023], [SR Before 2023])
+		formatString: 0.0%
+		lineageTag: 95079623-d6fc-491e-80ca-2f207a2ac707
+	measure 'Runs per Innings' = DIVIDE([Total Runs], SUM(FactBattingYear[innings]))
+		formatString: 0.00
+		lineageTag: 60f64534-9bfc-49a4-8905-c294a94f5476
+	measure 'Balls per Innings' = DIVIDE(SUM(FactBattingYear[balls]), SUM(FactBattingYear[innings]))
+		formatString: 0.00
+		lineageTag: 56581dec-d001-4fe4-8111-bb71467e0280
+	measure 'Fifty-Plus %' = DIVIDE([Centuries] + [Fifties], SUM(FactBattingYear[innings]))
+		formatString: 0.0%
+		lineageTag: 8fe37444-6e9a-4475-9e31-c93f9dc0824d
+	measure 'Conversion Change pp' = [Conversion Since 2023] - [Conversion Before 2023]
+		formatString: 0.0%
+		lineageTag: d3b573cc-91b6-443f-bec8-c33bd9beb4ce
+	measure 'Centuries per 10 Innings' = DIVIDE(10 * [Centuries], SUM(FactBattingYear[innings]))
+		formatString: 0.00
+		lineageTag: d1e1dd85-36d5-4897-bf35-9617822e17d5
+	measure 'Innings' = SUM(FactBattingYear[innings])
+		formatString: #,0
+		lineageTag: d0682905-deee-6cd2-52c3-d45e07f20781
+	measure 'Balls Faced' = SUM(FactBattingYear[balls])
+		formatString: #,0
+		lineageTag: 05554266-fd6e-79c8-6b4c-3f41066f88bb
+	measure 'Not Outs' = SUM(FactBattingYear[not_outs])
+		formatString: #,0
+		lineageTag: da6a6d4d-ad9b-1501-c28e-9c63e927168e
+	measure 'Innings Before 2023' = CALCULATE([Innings], DimYear[year] < 2023)
+		formatString: #,0
+		lineageTag: 6a6b2779-f800-37e2-9fa6-ebe03843ef32
+	measure 'Innings Since 2023' = CALCULATE([Innings], DimYear[year] >= 2023)
+		formatString: #,0
+		lineageTag: b22ecd37-b114-8169-21f7-8e311a3285a8
+	measure 'Balls per Dismissal' = DIVIDE([Balls Faced], [Dismissals])
+		formatString: 0.0
+		lineageTag: d2de6300-dcda-a8e6-67ef-ec5f1240082a
+	measure 'Balls per Dismissal Before 2023' = CALCULATE([Balls per Dismissal], DimYear[year] < 2023)
+		formatString: 0.0
+		lineageTag: b827777c-b576-22c0-68c3-582f9ade6ddc
+	measure 'Balls per Dismissal Since 2023' = CALCULATE([Balls per Dismissal], DimYear[year] >= 2023)
+		formatString: 0.0
+		lineageTag: 5811fcc5-ccb4-7bee-9980-d66527b1702e
+	measure 'Balls per Dismissal Change %' = DIVIDE([Balls per Dismissal Since 2023] - [Balls per Dismissal Before 2023], [Balls per Dismissal Before 2023])
+		formatString: 0.0%
+		lineageTag: b9e2f9ae-06aa-1903-9d55-b2f7154e7ce7
+	measure 'Runs per Innings Before 2023' = CALCULATE([Runs per Innings], DimYear[year] < 2023)
+		formatString: 0.0
+		lineageTag: d6b5fce0-7774-73de-a27a-5f1a4b4b43e3
+	measure 'Runs per Innings Since 2023' = CALCULATE([Runs per Innings], DimYear[year] >= 2023)
+		formatString: 0.0
+		lineageTag: b93b73dc-00f3-099c-3726-145dd45634a0
+	measure 'Runs per Innings Change %' = DIVIDE([Runs per Innings Since 2023] - [Runs per Innings Before 2023], [Runs per Innings Before 2023])
+		formatString: 0.0%
+		lineageTag: ac9a6b37-a7ad-6946-522f-ca58a3155fd7
+	measure 'Fifty-Plus Before 2023' = CALCULATE([Fifty-Plus %], DimYear[year] < 2023)
+		formatString: 0.0%
+		lineageTag: 76bef49d-d019-d545-e298-fb2d483f883b
+	measure 'Fifty-Plus Since 2023' = CALCULATE([Fifty-Plus %], DimYear[year] >= 2023)
+		formatString: 0.0%
+		lineageTag: 7640ca5a-8c12-686c-6e99-de35de663623
+	measure 'Fifty-Plus Change pp' = [Fifty-Plus Since 2023] - [Fifty-Plus Before 2023]
+		formatString: 0.0%
+		lineageTag: 5e957133-0769-070b-991f-58e7f2efb382
+	measure 'Runs Share Since 2023 %' = DIVIDE([Runs Since 2023], [Total Runs])
+		formatString: 0.0%
+		lineageTag: 32e01c15-e5e2-6b63-86eb-3809cb7dcbc0
+	measure 'Avg Gap Points' = [Avg Before 2023] - [Avg Since 2023]
+		formatString: 0.00
+		lineageTag: 40734d86-b590-de27-a7d4-dd2dff0499f5
+	measure 'SR Gap Points' = [SR Since 2023] - [SR Before 2023]
+		formatString: 0.00
+		lineageTag: 239c99fe-d654-b3bc-d17d-e34ad5a52f97
+	partition _Measures = m
+		mode: import
+		source =
+			let
+			    Source = #table(type table [_dummy = type text], {
+			        {"x"}
+			    })
+			in
+			    Source
+	annotation PBI_ResultType = Table

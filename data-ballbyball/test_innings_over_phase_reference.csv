@@ -1,0 +1,7 @@
+format,era,phase,balls,runs,strike_rate,dismissals
+Test,Before 2023,Innings overs 1-20,973,463,47.58,16
+Test,Before 2023,Innings overs 21-80,4238,2380,56.16,43
+Test,Before 2023,Innings overs 81+,1424,802,56.32,15
+Test,2023-2026,Innings overs 1-20,805,439,54.53,13
+Test,2023-2026,Innings overs 21-80,1273,771,60.57,26
+Test,2023-2026,Innings overs 81+,16,8,50.0,1

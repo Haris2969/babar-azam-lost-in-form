@@ -1,0 +1,37 @@
+{
+  "name": "H. Consultation — Stadium Green & Gold (Babar Azam)",
+  "dataColors": ["#2E9E5B", "#D4AF37", "#6EC6FF", "#FF8A7A", "#7BE495", "#9B7EDE", "#F2C14E", "#4ECDC4"],
+  "background": "#0A1F14",
+  "foreground": "#EEF6EE",
+  "tableAccent": "#D4AF37",
+  "good": "#7BE495",
+  "neutral": "#D4AF37",
+  "bad": "#FF8A7A",
+  "maximum": "#2E9E5B",
+  "center": "#D4AF37",
+  "minimum": "#FF8A7A",
+  "null": "#7FA487",
+  "textClasses": {
+    "title":    { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#EEF6EE" },
+    "header":   { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#9FC7A5" },
+    "label":    { "fontFace": "Segoe UI", "fontSize": 11, "color": "#EEF6EE" },
+    "callout":  { "fontFace": "Segoe UI Semibold", "fontSize": 36, "color": "#FFFFFF" }
+  },
+  "visualStyles": {
+    "*": { "*": {
+      "background": [{ "color": { "solid": { "color": "#12291C" } }, "transparency": 0, "show": true }],
+      "border": [{ "show": true, "color": { "solid": { "color": "#2A5A3C" } }, "radius": 10 }],
+      "title": [{ "show": true, "fontColor": { "solid": { "color": "#9FC7A5" } }, "fontSize": 11, "fontFamily": "Segoe UI Semibold" }]
+    }},
+    "card": { "*": { "labels": [{ "color": { "solid": { "color": "#FFFFFF" } }, "fontSize": 36, "fontFamily": "Segoe UI Semibold" }] } },
+    "slicer": { "*": {
+      "selection": [{ "selectAllCheckboxEnabled": true }],
+      "items": [{ "fontColor": { "solid": { "color": "#EEF6EE" } }, "background": { "solid": { "color": "#102A1A" } }, "outlineColor": { "solid": { "color": "#3A7A50" } } }]
+    }},
+    "tableEx": { "*": {
+      "grid": [{ "gridVertical": false, "gridHorizontal": true, "gridHorizontalColor": { "solid": { "color": "#234733" } }, "rowPadding": 4 }],
+      "columnHeaders": [{ "fontColor": { "solid": { "color": "#9FC7A5" } }, "backColor": { "solid": { "color": "#0F2618" } }, "outline": "BottomOnly", "outlineColor": { "solid": { "color": "#D4AF37" } } }],
+      "values": [{ "fontColorPrimary": { "solid": { "color": "#EEF6EE" } }, "backColorPrimary": { "solid": { "color": "#12291C" } }, "backColorSecondary": { "solid": { "color": "#0F2618" } } }]
+    }}
+  }
+}

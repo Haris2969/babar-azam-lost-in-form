@@ -1,0 +1,63 @@
+Total Runs = SUM(FactBattingYear[runs])
+Dismissals = SUM(FactBattingYear[innings]) - SUM(FactBattingYear[not_outs])
+Batting Average = DIVIDE([Total Runs],[Dismissals])
+Strike Rate = DIVIDE(100*[Total Runs],SUM(FactBattingYear[balls]))
+Centuries = SUM(FactBattingYear[centuries])
+Fifties = SUM(FactBattingYear[fifties])
+Runs Since 2023 = CALCULATE([Total Runs],DimYear[year]>=2023)
+Avg Before 2023 = CALCULATE([Batting Average],DimYear[year]<2023)
+Avg Since 2023 = CALCULATE([Batting Average],DimYear[year]>=2023)
+Avg Drop = [Avg Since 2023]-[Avg Before 2023]
+Conversion % = DIVIDE([Centuries],[Centuries]+[Fifties])
+
+-- v2 additions (30 Dec 2026 redo)
+Conversion Before 2023 = CALCULATE([Conversion %],DimYear[year]<2023)
+Conversion Since 2023 = CALCULATE([Conversion %],DimYear[year]>=2023)
+SR Before 2023 = CALCULATE([Strike Rate],DimYear[year]<2023)
+SR Since 2023 = CALCULATE([Strike Rate],DimYear[year]>=2023)
+Avg Drop % = DIVIDE([Avg Drop],[Avg Before 2023])
+Centuries Before 2023 = CALCULATE([Centuries],DimYear[year]<2023)
+Centuries Since 2023 = CALCULATE([Centuries],DimYear[year]>=2023)
+
+-- v3 problem-areas measures (ball-by-ball fact table: FactDeliveries from data-ballbyball CSVs)
+Dot Ball % = DIVIDE(CALCULATE(COUNTROWS(FactDeliveries),FactDeliveries[runs_batter]=0),COUNTROWS(FactDeliveries))
+Bowled LBW % = DIVIDE(CALCULATE(COUNTROWS(FactDismissals),FactDismissals[kind] IN {"bowled","lbw"}),COUNTROWS(FactDismissals))
+Non-Boundary SR = DIVIDE(100*CALCULATE(SUM(FactDeliveries[runs_batter]),FactDeliveries[runs_batter]<4),CALCULATE(COUNTROWS(FactDeliveries),FactDeliveries[runs_batter]<4))
+Duck % = DIVIDE(CALCULATE(COUNTROWS(FactInnings),FactInnings[runs]=0,FactInnings[dismissed]=TRUE),COUNTROWS(FactInnings))
+
+-- v4 chart-first rebuild (30 Dec 2026): era calculation measures (now in PBIP _Measures, 24 total)
+SR Change % = DIVIDE([SR Since 2023]-[SR Before 2023],[SR Before 2023])
+Runs per Innings = DIVIDE([Total Runs],SUM(FactBattingYear[innings]))
+Balls per Innings = DIVIDE(SUM(FactBattingYear[balls]),SUM(FactBattingYear[innings]))
+Fifty-Plus % = DIVIDE([Centuries]+[Fifties],SUM(FactBattingYear[innings]))
+Conversion Change pp = [Conversion Since 2023]-[Conversion Before 2023]
+Centuries per 10 Innings = DIVIDE(10*[Centuries],SUM(FactBattingYear[innings]))
+
+-- EraMetrics table measures (78 embedded rows: format x era x metric, ball-by-ball verified)
+-- Dot % = CALCULATE(SUM(EraMetrics[value]),EraMetrics[metric]="Dot %")  -- same pattern for:
+-- Rotation %, Singles %, Non-Boundary SR, Boundary Run %, Balls per Boundary, Bowled LBW %,
+-- Caught %, Duck %, Under 30 %, Conversion % (era), Fifty-Plus %, First-10 Out %
+-- % change formula everywhere: (2023-2026 - before 2023) / before 2023
+
+-- v5 recruiter upgrade (30 Dec 2026): survival / rolling / quality measures (now in PBIP: 42 _Measures + 19 EraMetrics measures = 61)
+Innings = SUM(FactBattingYear[innings])
+Balls Faced = SUM(FactBattingYear[balls])
+Not Outs = SUM(FactBattingYear[not_outs])
+Innings Before 2023 = CALCULATE([Innings],DimYear[year]<2023)
+Innings Since 2023 = CALCULATE([Innings],DimYear[year]>=2023)
+Balls per Dismissal = DIVIDE([Balls Faced],[Dismissals])
+Balls per Dismissal Before 2023 = CALCULATE([Balls per Dismissal],DimYear[year]<2023)
+Balls per Dismissal Since 2023 = CALCULATE([Balls per Dismissal],DimYear[year]>=2023)
+Balls per Dismissal Change % = DIVIDE([Balls per Dismissal Since 2023]-[Balls per Dismissal Before 2023],[Balls per Dismissal Before 2023])
+Runs per Innings Before 2023 = CALCULATE([Runs per Innings],DimYear[year]<2023)
+Runs per Innings Since 2023 = CALCULATE([Runs per Innings],DimYear[year]>=2023)
+Runs per Innings Change % = DIVIDE([Runs per Innings Since 2023]-[Runs per Innings Before 2023],[Runs per Innings Before 2023])
+Fifty-Plus Before 2023 = CALCULATE([Fifty-Plus %],DimYear[year]<2023)
+Fifty-Plus Since 2023 = CALCULATE([Fifty-Plus %],DimYear[year]>=2023)
+Fifty-Plus Change pp = [Fifty-Plus Since 2023]-[Fifty-Plus Before 2023]
+Runs Share Since 2023 % = DIVIDE([Runs Since 2023],[Total Runs])
+Avg Gap Points = [Avg Before 2023]-[Avg Since 2023]
+SR Gap Points = [SR Since 2023]-[SR Before 2023]
+-- EraMetrics additions (114 rows): Median Score, Q1 Score, Q3 Score,
+-- Rolling-10 Avg (era end) = rolling-10 average at end-2022 (Before row) vs latest (2023-2026 row),
+-- Balls per Dismissal (era), Coverage % -- same CALCULATE/SUM pattern as Dot %.

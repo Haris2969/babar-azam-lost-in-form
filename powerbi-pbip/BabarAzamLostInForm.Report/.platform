@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.1.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Babar Azam — Lost in Form"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "189d9615-61cb-43ce-9854-84c3100a7c98"
+  }
+}

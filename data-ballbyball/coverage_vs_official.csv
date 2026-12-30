@@ -1,0 +1,10 @@
+format,era,cricsheet_matches_in_XI,official_matches,matches_missing,cricsheet_innings,official_innings,innings_missing,cricsheet_runs,official_runs,runs_missing,runs_coverage_pct,cricsheet_balls,official_balls,balls_missing,cricsheet_dismissals,cricsheet_not_outs,official_not_outs,cricsheet_average,official_average,cricsheet_strike_rate,official_strike_rate
+Test,Before 2023,46,46,0,83,83,0,3645,3645,0,100.0,6635,6635,0,74,9,9,49.26,49.26,54.94,54.94
+Test,2023-2026,22,22,0,42,42,0,1218,1218,0,100.0,2094,2094,0,40,2,2,30.45,30.45,58.17,58.17
+Test,Career,68,68,0,125,125,0,4863,4863,0,100.0,8729,8729,0,114,11,11,42.66,42.66,55.71,55.71
+ODI,Before 2023,90,92,2,88,90,2,4553,4664,111,97.62,5052,5197,145,76,12,12,59.91,59.79,90.12,89.74
+ODI,2023-2026,52,56,4,51,55,4,1893,2080,187,91.01,2367,2614,247,47,4,4,40.28,40.78,79.97,79.57
+ODI,Career,142,148,6,139,145,6,6446,6744,298,95.58,7419,7811,392,123,16,16,52.41,52.28,86.89,86.34
+T20I,Before 2023,97,99,2,92,94,2,3304,3355,51,98.48,2577,2625,48,79,13,13,41.82,41.42,128.21,127.81
+T20I,2023-2026,45,46,1,42,42,0,1241,1241,0,100.0,965,965,0,37,5,5,33.54,33.54,128.6,128.6
+T20I,Career,142,145,3,134,136,2,4545,4596,51,98.89,3542,3590,48,116,18,18,39.18,38.95,128.32,128.02

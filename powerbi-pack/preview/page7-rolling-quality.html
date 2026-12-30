@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Rolling Form and Quality - Power BI page 7 preview</title><style>
+*{box-sizing:border-box;margin:0}body{font-family:Inter,system-ui,'Segoe UI',Arial,sans-serif;background:#03120b;color:#eef7f0}
+:root{--gold:#f5c542;--lime:#7ee787;--red:#ff5d5d;--mut:#9fc7ad;--card:#08251a}
+.wrap{max-width:1240px;margin:auto;padding:20px}
+.hero{border-radius:26px;padding:34px 30px;background:radial-gradient(800px 380px at 88% -10%,#f5c54244,transparent),linear-gradient(135deg,#06301c,#03120b 68%);border:1px solid #f5c54255;animation:fadeUp .8s both}
+.eyebrow{letter-spacing:.24em;font-size:11px;color:var(--gold);font-weight:800}
+h1{font-size:clamp(46px,8vw,92px);line-height:.94;font-weight:950;margin:8px 0}h1 .gold{color:var(--gold)}
+.sub{font-size:17px;color:#d7efdd;max-width:900px;line-height:1.5}.sub b{color:var(--gold)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+.kpi{background:linear-gradient(160deg,#0a2e1f,var(--card));border:1px solid #ffffff1c;border-radius:18px;padding:16px;transition:transform .3s,border-color .3s}
+.kpi:hover{transform:translateY(-3px);border-color:#f5c54266}
+.kpi .n{font-size:30px;font-weight:950;color:var(--gold)}.kpi .l{font-size:12.5px;color:#d7efdd;font-weight:700;margin:2px 0}
+.kpi .c{font-size:11.5px;color:var(--mut);line-height:1.45}.down{color:var(--red);font-weight:900}.up{color:var(--lime);font-weight:900}
+.formulas{margin-top:14px;background:#0007;border:1px dashed #f5c54277;border-radius:14px;padding:12px 16px;font-size:12.5px;color:#ffe9a8;line-height:1.7}
+section{margin-top:30px}.kicker{letter-spacing:.2em;font-size:11px;color:var(--gold);font-weight:900}
+h2{font-size:clamp(24px,3.6vw,36px);margin:4px 0 4px}h2 span{color:var(--gold)}
+.lead{color:var(--mut);font-size:14px;margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.chart{background:linear-gradient(160deg,#0a2e1f,var(--card));border:1px solid #ffffff1c;border-radius:18px;padding:14px 14px 10px;animation:fadeUp .7s both}
+.chart figcaption{font-weight:850;font-size:15px;margin-bottom:6px}
+.chart svg{width:100%;height:auto;display:block}
+.ax{font-size:11px;fill:#9fc7ad}.vl{font-size:11px;font-weight:800;fill:#eef7f0}.vl.dark{fill:#06281a}.gold-t{fill:#f5c542;font-weight:800}
+.grid{stroke:#ffffff14;stroke-width:1}.zero{stroke:#ffffff55;stroke-width:1.5}
+.bar{transform-origin:bottom;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
+.ln{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 1.4s ease both}
+.calc{font-size:11.5px;color:var(--mut);border-top:1px solid #ffffff18;padding-top:7px;margin-top:4px;line-height:1.5}
+.findings{background:linear-gradient(160deg,#0a2e1f,var(--card));border:1px solid #f5c54255;border-radius:18px;padding:18px 22px}
+.findings li{margin:0 0 10px 18px;line-height:1.55;font-size:14.5px}.findings b{color:var(--gold)}
+.letter{background:linear-gradient(150deg,#fff8e6,#f3e5bb);color:#1c2a1e;border-radius:20px;padding:24px;line-height:1.65;font-size:15.5px}
+.letter h2{color:#073d20}.letter p{margin-bottom:10px}
+.targets{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.target{background:var(--card);border:1px solid #ffffff1c;border-radius:16px;padding:14px;font-size:13px;line-height:1.55;color:#d7efdd}
+.target b{color:var(--gold);display:block;margin-bottom:4px}
+.gloss{font-size:12px;color:var(--mut);line-height:1.7;margin-top:14px}.gloss b{color:var(--gold)}
+footer{color:var(--mut);font-size:12px;line-height:1.7;padding:24px 2px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleY(.2);opacity:.4}to{transform:scaleY(1);opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(max-width:900px){.kpis,.targets{grid-template-columns:1fr 1fr}.grid2,.grid3{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.ln{stroke-dashoffset:0}}
+
+/* v4 polish */
+:root{--mut:#b9dec6;--card:#08251a;--line:#ffffff26}
+body{line-height:1.55}
+.wrap{max-width:1280px;padding:24px 22px 8px}
+.hero{padding:40px 36px}
+h1{letter-spacing:-.01em}
+.sub{font-size:17.5px}
+.kpis{gap:16px;margin-top:18px}
+.kpi{padding:18px;box-shadow:0 10px 28px #00000055}
+.kpi .n{font-size:33px;letter-spacing:-.01em}
+.kpi .c{color:var(--mut)}
+section{margin-top:40px}
+h2{letter-spacing:-.01em}
+.lead{font-size:14.5px;max-width:920px}
+.grid2,.grid3{gap:16px}
+.chart{padding:16px 16px 12px;box-shadow:0 10px 28px #00000044;transition:opacity .45s ease,transform .45s ease}
+.chart figcaption{font-size:15.5px;letter-spacing:.01em}
+.ax{fill:#b9dec6;font-size:11.5px}
+.calc{font-size:12px;color:var(--mut)}
+.bar,.tip{transition:opacity .45s ease}
+.dim{opacity:.10!important}
+.chart-hidden{display:none!important}
+.slicers{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;
+ background:#04180fee;backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;
+ padding:12px 16px;margin-top:18px;box-shadow:0 12px 30px #00000066}
+.slicer-group{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.slicer-label{font-size:11px;letter-spacing:.18em;font-weight:900;color:var(--gold);text-transform:uppercase}
+.pill{font:inherit;font-size:13px;font-weight:750;color:#eef7f0;background:#0a2e1f;border:1px solid var(--line);
+ border-radius:999px;padding:7px 14px;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.pill:hover{border-color:#f5c54288;transform:translateY(-1px)}
+.pill[aria-pressed="true"]{background:var(--gold);color:#231a02;border-color:var(--gold)}
+.pill:focus-visible,.bar:focus-visible,.tip:focus-visible{outline:3px solid #7ee787;outline-offset:2px}
+.slicer-status{font-size:12.5px;color:var(--mut);flex-basis:100%}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;margin-top:12px;background:var(--card)}
+.eratable{border-collapse:collapse;width:100%;min-width:760px;font-size:13.5px}
+.eratable caption{text-align:left;padding:14px 16px;color:var(--mut);font-size:12.5px;line-height:1.6}
+.eratable th,.eratable td{padding:9px 12px;border-top:1px solid #ffffff14;text-align:right;white-space:nowrap}
+.eratable th[scope="row"],.eratable thead th:first-child{text-align:left}
+.eratable thead th{color:var(--gold);border-top:none}
+.eratable tbody tr{transition:background .25s}
+.eratable tbody tr:hover{background:#ffffff0d}
+.eratable td.hl,.eratable th.hl{background:#f5c54222}
+.checks{margin:6px 0 4px 18px;line-height:1.65;font-size:13.5px;color:#d7efdd}
+.checks li{margin-bottom:8px}.checks b{color:var(--gold)}
+.quality-panel code{color:#ffe9a8}
+#tooltip{position:fixed;z-index:99;pointer-events:none;background:#02100a;border:1px solid #f5c54288;color:#fff8e6;
+ font-size:13px;font-weight:700;padding:7px 11px;border-radius:10px;opacity:0;transition:opacity .18s;max-width:280px;
+ box-shadow:0 10px 24px #00000088}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:20px 2px 30px}
+@media(max-width:900px){.wrap{padding:14px 12px 4px}.hero{padding:26px 20px}.kpi .n{font-size:27px}
+ .slicers{position:static}.slicer-status{flex-basis:auto}}
+@media(max-width:520px){.kpis,.targets{grid-template-columns:1fr}.pill{padding:7px 11px;font-size:12.5px}}
+</style></head><body><div class="wrap"><header class="hero"><div class="eyebrow">H. CONSULTATION - PUBLISHER: HARIS ALI PARACHA - POWER BI PAGE 7 - DESIGN PREVIEW (NOT A DESKTOP SCREENSHOT)</div>
+<h1 style="font-size:54px">ROLLING FORM <span class="gold">&amp; QUALITY</span></h1>
+<p class="sub">Survival, typical score and data coverage. Balls/dismissal = balls / dismissals. Rolling-10 = runs / dismissals over last 10 innings.</p></header>
+<div class="kpis"><div class="kpi"><div class="n">-41.6%</div><div class="l">Test balls / dismissal</div><div class="c">89.7 to 52.4 balls survived per dismissal.</div></div><div class="kpi"><div class="n">93.0 to 42.1</div><div class="l">ODI rolling-10 average</div><div class="c">End of 2022 to latest 10 innings.</div></div><div class="kpi"><div class="n">30 to 24</div><div class="l">Test median score</div><div class="c">Typical innings shrank; IQR 8-70 to 9-42.</div></div><div class="kpi"><div class="n">95.6%</div><div class="l">ODI ball-by-ball coverage</div><div class="c">Afghanistan matches withheld by Cricsheet.</div></div></div>
+<section><div class="grid2">
+<figure class="chart" ><figcaption>Balls per dismissal: before vs since (survival)</figcaption><svg viewBox="0 0 560 300" role="img" aria-label="bpd"><line class="grid" x1="46" y1="34" x2="550" y2="34"/><text class="ax" x="40" y="38" text-anchor="end">106</text><line class="grid" x1="46" y1="90" x2="550" y2="90"/><text class="ax" x="40" y="94" text-anchor="end">79</text><line class="grid" x1="46" y1="145" x2="550" y2="145"/><text class="ax" x="40" y="149" text-anchor="end">53</text><line class="grid" x1="46" y1="200" x2="550" y2="200"/><text class="ax" x="40" y="204" text-anchor="end">26</text><line class="grid" x1="46" y1="256" x2="550" y2="256"/><text class="ax" x="40" y="260" text-anchor="end">0</text><rect x="46" y="6" width="11" height="11" rx="2" fill="#3ddc84"/><text class="ax" x="62" y="16">Before 2023</text><rect x="158" y="6" width="11" height="11" rx="2" fill="#f5c542"/><text class="ax" x="174" y="16">2023–2026</text><rect class="bar tip" tabindex="0" data-fmt="Test" data-era="before" data-tip="Test Before 2023: 89.7" x="82" y="68" width="44" height="188" rx="4" fill="#3ddc84"><title>Test Before 2023: 89.7</title></rect><text class="vl" x="104" y="63" text-anchor="middle">89.7</text><rect class="bar tip" tabindex="0" data-fmt="Test" data-era="since" data-tip="Test 2023–2026: 52.4" x="132" y="146" width="44" height="110" rx="4" fill="#f5c542"><title>Test 2023–2026: 52.4</title></rect><text class="vl" x="154" y="141" text-anchor="middle">52.4</text><text class="ax" x="129" y="276" text-anchor="middle">Test</text><rect class="bar tip" tabindex="0" data-fmt="ODI" data-era="before" data-tip="ODI Before 2023: 66.6" x="248" y="116" width="44" height="140" rx="4" fill="#3ddc84"><title>ODI Before 2023: 66.6</title></rect><text class="vl" x="270" y="111" text-anchor="middle">66.6</text><rect class="bar tip" tabindex="0" data-fmt="ODI" data-era="since" data-tip="ODI 2023–2026: 51.3" x="298" y="148" width="44" height="108" rx="4" fill="#f5c542"><title>ODI 2023–2026: 51.3</title></rect><text class="vl" x="320" y="143" text-anchor="middle">51.3</text><text class="ax" x="295" y="276" text-anchor="middle">ODI</text><rect class="bar tip" tabindex="0" data-fmt="T20I" data-era="before" data-tip="T20I Before 2023: 32.4" x="414" y="188" width="44" height="68" rx="4" fill="#3ddc84"><title>T20I Before 2023: 32.4</title></rect><text class="vl" x="436" y="183" text-anchor="middle">32.4</text><rect class="bar tip" tabindex="0" data-fmt="T20I" data-era="since" data-tip="T20I 2023–2026: 26.1" x="464" y="201" width="44" height="55" rx="4" fill="#f5c542"><title>T20I 2023–2026: 26.1</title></rect><text class="vl" x="486" y="196" text-anchor="middle">26.1</text><text class="ax" x="461" y="276" text-anchor="middle">T20I</text></svg><div class="calc">Test -41.6% - ODI -23.1% - T20I -19.5% survival.</div></figure>
+<figure class="chart" ><figcaption>Rolling-10 average at era end (end-2022 vs latest)</figcaption><svg viewBox="0 0 560 300" role="img" aria-label="roll"><line class="grid" x1="46" y1="34" x2="550" y2="34"/><text class="ax" x="40" y="38" text-anchor="end">110</text><line class="grid" x1="46" y1="90" x2="550" y2="90"/><text class="ax" x="40" y="94" text-anchor="end">82</text><line class="grid" x1="46" y1="145" x2="550" y2="145"/><text class="ax" x="40" y="149" text-anchor="end">55</text><line class="grid" x1="46" y1="200" x2="550" y2="200"/><text class="ax" x="40" y="204" text-anchor="end">27</text><line class="grid" x1="46" y1="256" x2="550" y2="256"/><text class="ax" x="40" y="260" text-anchor="end">0</text><rect x="46" y="6" width="11" height="11" rx="2" fill="#3ddc84"/><text class="ax" x="62" y="16">Before 2023</text><rect x="158" y="6" width="11" height="11" rx="2" fill="#f5c542"/><text class="ax" x="174" y="16">2023–2026</text><rect class="bar tip" tabindex="0" data-fmt="Test" data-era="before" data-tip="Test Before 2023: 62.0" x="82" y="131" width="44" height="125" rx="4" fill="#3ddc84"><title>Test Before 2023: 62.0</title></rect><text class="vl" x="104" y="126" text-anchor="middle">62.0</text><rect class="bar tip" tabindex="0" data-fmt="Test" data-era="since" data-tip="Test 2023–2026: 44.9" x="132" y="165" width="44" height="91" rx="4" fill="#f5c542"><title>Test 2023–2026: 44.9</title></rect><text class="vl" x="154" y="160" text-anchor="middle">44.9</text><text class="ax" x="129" y="276" text-anchor="middle">Test</text><rect class="bar tip" tabindex="0" data-fmt="ODI" data-era="before" data-tip="ODI Before 2023: 93.0" x="248" y="68" width="44" height="188" rx="4" fill="#3ddc84"><title>ODI Before 2023: 93.0</title></rect><text class="vl" x="270" y="63" text-anchor="middle">93.0</text><rect class="bar tip" tabindex="0" data-fmt="ODI" data-era="since" data-tip="ODI 2023–2026: 42.1" x="298" y="171" width="44" height="85" rx="4" fill="#f5c542"><title>ODI 2023–2026: 42.1</title></rect><text class="vl" x="320" y="166" text-anchor="middle">42.1</text><text class="ax" x="295" y="276" text-anchor="middle">ODI</text><rect class="bar tip" tabindex="0" data-fmt="T20I" data-era="before" data-tip="T20I Before 2023: 21.5" x="414" y="213" width="44" height="43" rx="4" fill="#3ddc84"><title>T20I Before 2023: 21.5</title></rect><text class="vl" x="436" y="208" text-anchor="middle">21.5</text><rect class="bar tip" tabindex="0" data-fmt="T20I" data-era="since" data-tip="T20I 2023–2026: 34.8" x="464" y="186" width="44" height="70" rx="4" fill="#f5c542"><title>T20I 2023–2026: 34.8</title></rect><text class="vl" x="486" y="181" text-anchor="middle">34.8</text><text class="ax" x="461" y="276" text-anchor="middle">T20I</text></svg><div class="calc">ODI 93.0 to 42.1. Test recovering; T20I above its end-2022 level.</div></figure>
+<figure class="chart" ><figcaption>Median score by era (typical innings)</figcaption><svg viewBox="0 0 560 300" role="img" aria-label="Median score by era"><line class="grid" x1="46" y1="34" x2="550" y2="34"/><text class="ax" x="40" y="38" text-anchor="end">48</text><line class="grid" x1="46" y1="90" x2="550" y2="90"/><text class="ax" x="40" y="94" text-anchor="end">36</text><line class="grid" x1="46" y1="145" x2="550" y2="145"/><text class="ax" x="40" y="149" text-anchor="end">24</text><line class="grid" x1="46" y1="200" x2="550" y2="200"/><text class="ax" x="40" y="204" text-anchor="end">12</text><line class="grid" x1="46" y1="256" x2="550" y2="256"/><text class="ax" x="40" y="260" text-anchor="end">0</text><rect x="46" y="6" width="11" height="11" rx="2" fill="#3ddc84"/><text class="ax" x="62" y="16">Before 2023</text><rect x="158" y="6" width="11" height="11" rx="2" fill="#f5c542"/><text class="ax" x="174" y="16">2023–2026</text><rect class="bar tip" tabindex="0" data-fmt="Test" data-era="before" data-tip="Test Before 2023: 30" x="82" y="117" width="44" height="139" rx="4" fill="#3ddc84"><title>Test Before 2023: 30</title></rect><text class="vl" x="104" y="112" text-anchor="middle">30</text><rect class="bar tip" tabindex="0" data-fmt="Test" data-era="since" data-tip="Test 2023–2026: 24" x="132" y="145" width="44" height="111" rx="4" fill="#f5c542"><title>Test 2023–2026: 24</title></rect><text class="vl" x="154" y="140" text-anchor="middle">24</text><text class="ax" x="129" y="276" text-anchor="middle">Test</text><rect class="bar tip" tabindex="0" data-fmt="ODI" data-era="before" data-tip="ODI Before 2023: 40" x="248" y="68" width="44" height="188" rx="4" fill="#3ddc84"><title>ODI Before 2023: 40</title></rect><text class="vl" x="270" y="63" text-anchor="middle">40</text><rect class="bar tip" tabindex="0" data-fmt="ODI" data-era="since" data-tip="ODI 2023–2026: 29" x="298" y="121" width="44" height="135" rx="4" fill="#f5c542"><title>ODI 2023–2026: 29</title></rect><text class="vl" x="320" y="116" text-anchor="middle">29</text><text class="ax" x="295" y="276" text-anchor="middle">ODI</text><rect class="bar tip" tabindex="0" data-fmt="T20I" data-era="before" data-tip="T20I Before 2023: 30" x="414" y="114" width="44" height="142" rx="4" fill="#3ddc84"><title>T20I Before 2023: 30</title></rect><text class="vl" x="436" y="109" text-anchor="middle">30</text><rect class="bar tip" tabindex="0" data-fmt="T20I" data-era="since" data-tip="T20I 2023–2026: 24" x="464" y="142" width="44" height="114" rx="4" fill="#f5c542"><title>T20I 2023–2026: 24</title></rect><text class="vl" x="486" y="137" text-anchor="middle">24</text><text class="ax" x="461" y="276" text-anchor="middle">T20I</text></svg><div class="calc">Test IQR 8–70 → 9–42 · ODI IQR 19–83 → 10–51 · T20I IQR 10–52 → 6–46</div></figure>
+<figure class="chart" ><figcaption>Ball-by-ball coverage vs official runs (%)</figcaption><svg viewBox="0 0 560 300" role="img" aria-label="Ball-by-ball runs coverage vs official (%)"><line class="grid" x1="46" y1="34" x2="550" y2="34"/><text class="ax" x="40" y="38" text-anchor="end">118</text><line class="grid" x1="46" y1="90" x2="550" y2="90"/><text class="ax" x="40" y="94" text-anchor="end">88</text><line class="grid" x1="46" y1="145" x2="550" y2="145"/><text class="ax" x="40" y="149" text-anchor="end">59</text><line class="grid" x1="46" y1="200" x2="550" y2="200"/><text class="ax" x="40" y="204" text-anchor="end">30</text><line class="grid" x1="46" y1="256" x2="550" y2="256"/><text class="ax" x="40" y="260" text-anchor="end">0</text><rect x="46" y="6" width="11" height="11" rx="2" fill="#3ddc84"/><text class="ax" x="62" y="16">Before 2023</text><rect x="158" y="6" width="11" height="11" rx="2" fill="#f5c542"/><text class="ax" x="174" y="16">2023–2026</text><rect class="bar tip" tabindex="0" data-fmt="Test" data-era="before" data-tip="Test Before 2023: 100.0%" x="82" y="68" width="44" height="188" rx="4" fill="#3ddc84"><title>Test Before 2023: 100.0%</title></rect><text class="vl" x="104" y="63" text-anchor="middle">100.0</text><rect class="bar tip" tabindex="0" data-fmt="Test" data-era="since" data-tip="Test 2023–2026: 100.0%" x="132" y="68" width="44" height="188" rx="4" fill="#f5c542"><title>Test 2023–2026: 100.0%</title></rect><text class="vl" x="154" y="63" text-anchor="middle">100.0</text><text class="ax" x="129" y="276" text-anchor="middle">Test</text><rect class="bar tip" tabindex="0" data-fmt="ODI" data-era="before" data-tip="ODI Before 2023: 97.6%" x="248" y="72" width="44" height="184" rx="4" fill="#3ddc84"><title>ODI Before 2023: 97.6%</title></rect><text class="vl" x="270" y="67" text-anchor="middle">97.6</text><rect class="bar tip" tabindex="0" data-fmt="ODI" data-era="since" data-tip="ODI 2023–2026: 91.0%" x="298" y="85" width="44" height="171" rx="4" fill="#f5c542"><title>ODI 2023–2026: 91.0%</title></rect><text class="vl" x="320" y="80" text-anchor="middle">91.0</text><text class="ax" x="295" y="276" text-anchor="middle">ODI</text><rect class="bar tip" tabindex="0" data-fmt="T20I" data-era="before" data-tip="T20I Before 2023: 98.5%" x="414" y="71" width="44" height="185" rx="4" fill="#3ddc84"><title>T20I Before 2023: 98.5%</title></rect><text class="vl" x="436" y="66" text-anchor="middle">98.5</text><rect class="bar tip" tabindex="0" data-fmt="T20I" data-era="since" data-tip="T20I 2023–2026: 100.0%" x="464" y="68" width="44" height="188" rx="4" fill="#f5c542"><title>T20I 2023–2026: 100.0%</title></rect><text class="vl" x="486" y="63" text-anchor="middle">100.0</text><text class="ax" x="461" y="276" text-anchor="middle">T20I</text></svg><div class="calc">Test exact; ODI/T20I gaps are withheld Afghanistan matches - stated, not hidden.</div></figure>
+</div></section>
+<footer>Publisher: Haris Ali Paracha - H. Consultation - Data checked 30 Dec 2026 - Design preview for PBIP page 7, not a Power BI Desktop screenshot - Preview only, not published.</footer></div></body></html>

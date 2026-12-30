@@ -1,0 +1,19 @@
+table DimFormat
+	lineageTag: e03565cd-cd64-472c-bdd1-7e1dc2b2ca6e
+	column format
+		dataType: text
+		sourceColumn: format
+		summarizeBy: none
+		lineageTag: c590574c-b4aa-4a19-92df-b730086e24fc
+	partition DimFormat = m
+		mode: import
+		source =
+			let
+			    Source = #table(type table [format = type text], {
+			        {"Test"},
+			        {"ODI"},
+			        {"T20I"}
+			    })
+			in
+			    Source
+	annotation PBI_ResultType = Table

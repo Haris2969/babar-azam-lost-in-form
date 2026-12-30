@@ -1,0 +1,355 @@
+format,match_id,date,era,opposition,innings_idx,over,kind,bowler,fielder,was_batter,balls_faced_at_dismissal,score_at_dismissal
+ODI,868731,2015-05-31,Before 2023,Zimbabwe,0,47,bowled,CB Mpofu,,1,60,54
+ODI,860269,2015-07-11,Before 2023,Sri Lanka,1,26,lbw,TM Dilshan,,1,30,25
+ODI,860271,2015-07-15,Before 2023,Sri Lanka,0,24,bowled,TAM Siriwardana,,1,19,12
+ODI,902643,2015-11-13,Before 2023,England,1,3,lbw,DJ Willey,,1,6,4
+ODI,902645,2015-11-17,Before 2023,England,0,11,caught,CR Woakes,AU Rashid,1,30,22
+ODI,902647,2015-11-20,Before 2023,England,1,26,caught,AU Rashid,AD Hales,1,51,51
+ODI,914227,2016-01-25,Before 2023,New Zealand,1,37,caught,CJ Anderson,HM Nicholls,1,76,62
+ODI,914265,2016-01-31,Before 2023,New Zealand,0,34,caught,MJ Henry,MJ Guptill,1,77,83
+ODI,913649,2016-08-18,Before 2023,Ireland,0,30,caught,BJ McCarthy,NJ O'Brien,1,29,29
+ODI,913653,2016-08-24,Before 2023,England,0,24,lbw,AU Rashid,,1,42,40
+ODI,913655,2016-08-27,Before 2023,England,0,14,bowled,LE Plunkett,,1,33,30
+ODI,913657,2016-08-30,Before 2023,England,1,16,caught,BA Stokes,EJG Morgan,1,19,9
+ODI,913659,2016-09-01,Before 2023,England,0,23,caught,MM Ali,LE Plunkett,1,21,12
+ODI,913661,2016-09-04,Before 2023,England,1,14,bowled,MA Wood,,1,29,31
+T20I,1050219,2016-09-24,Before 2023,West Indies,0,9,caught,CR Brathwaite,KA Pollard,1,18,19
+ODI,1050223,2016-09-30,Before 2023,West Indies,0,43,caught,CR Brathwaite,KA Pollard,1,131,120
+ODI,1050225,2016-10-02,Before 2023,West Indies,0,46,caught,AS Joseph,CR Brathwaite,1,126,123
+ODI,1050227,2016-10-05,Before 2023,West Indies,0,46,bowled,KA Pollard,,1,106,117
+Test,1050229,2016-10-13,Before 2023,West Indies,0,143,caught,D Bishoo,JO Holder,1,105,69
+Test,1050229,2016-10-13,Before 2023,West Indies,2,18,bowled,D Bishoo,,1,38,21
+Test,1019993,2016-11-17,Before 2023,New Zealand,0,19,caught,C de Grandhomme,LRPL Taylor,1,21,7
+Test,1019993,2016-11-17,Before 2023,New Zealand,2,41,caught,N Wagner,BJ Watling,1,66,29
+Test,1019995,2016-11-25,Before 2023,New Zealand,3,68,bowled,MJ Santner,,1,25,16
+Test,1000881,2016-12-15,Before 2023,Australia,1,20,caught,JR Hazlewood,SPD Smith,1,41,19
+Test,1000881,2016-12-15,Before 2023,Australia,3,27,caught,NM Lyon,SPD Smith,1,36,14
+Test,1000883,2016-12-26,Before 2023,Australia,0,26,caught,JR Hazlewood,SPD Smith,1,43,23
+Test,1000883,2016-12-26,Before 2023,Australia,2,5,lbw,MA Starc,,1,6,3
+Test,1000885,2017-01-03,Before 2023,Australia,1,4,lbw,JR Hazlewood,,1,4,0
+Test,1000885,2017-01-03,Before 2023,Australia,3,21,lbw,JR Hazlewood,,1,11,9
+ODI,1000887,2017-01-13,Before 2023,Australia,1,26,caught,PJ Cummins,SPD Smith,1,46,33
+ODI,1000889,2017-01-15,Before 2023,Australia,1,31,caught,MA Starc,JR Hazlewood,1,49,34
+ODI,1000891,2017-01-19,Before 2023,Australia,0,43,caught,JR Hazlewood,PSP Handscomb,1,100,84
+ODI,1000893,2017-01-22,Before 2023,Australia,1,14,caught,TM Head,JR Hazlewood,1,39,31
+ODI,1000895,2017-01-26,Before 2023,Australia,1,37,caught,JR Hazlewood,TM Head,1,109,100
+T20I,1077947,2017-03-26,Before 2023,West Indies,1,15,caught,JO Holder,R Powell,1,30,29
+T20I,1077948,2017-03-30,Before 2023,West Indies,0,8,caught,CR Brathwaite,CAK Walton,1,28,27
+T20I,1085495,2017-04-01,Before 2023,West Indies,0,16,bowled,SP Narine,,1,38,43
+T20I,1085496,2017-04-02,Before 2023,West Indies,1,18,caught,KOK Williams,R Powell,1,36,38
+ODI,1077949,2017-04-07,Before 2023,West Indies,0,36,caught,AR Nurse,AS Joseph,1,21,13
+ODI,1077951,2017-04-11,Before 2023,West Indies,1,9,bowled,ST Gabriel,,1,22,16
+Test,1077953,2017-04-21,Before 2023,West Indies,1,69,bowled,ST Gabriel,,1,201,72
+Test,1077954,2017-04-30,Before 2023,West Indies,1,57,caught and bowled,ST Gabriel,,1,2,0
+Test,1077954,2017-04-30,Before 2023,West Indies,3,8,caught,AS Joseph,SO Dowrich,1,2,0
+Test,1077955,2017-05-10,Before 2023,West Indies,0,55,caught,AS Joseph,KOA Powell,1,124,55
+Test,1077955,2017-05-10,Before 2023,West Indies,2,7,caught,RL Chase,SO Hetmyer,1,10,0
+ODI,1022353,2017-06-04,Before 2023,India,1,13,caught,UT Yadav,RA Jadeja,1,12,8
+ODI,1022369,2017-06-12,Before 2023,Sri Lanka,1,16,caught,N Pradeep,DM de Silva,1,18,10
+ODI,1022375,2017-06-18,Before 2023,India,0,43,caught,KM Jadhav,Yuvraj Singh,1,52,46
+T20I,1117821,2017-09-12,Before 2023,ICC World XI,0,16,caught,Imran Tahir,DA Miller,1,52,86
+T20I,1117822,2017-09-13,Before 2023,ICC World XI,0,17,caught,S Badree,DA Miller,1,38,45
+T20I,1117824,2017-09-15,Before 2023,ICC World XI,0,20,caught,NLTC Perera,F du Plessis,1,31,48
+Test,1120284,2017-09-28,Before 2023,Sri Lanka,1,113,caught,N Pradeep,N Dickwella,1,81,28
+Test,1120284,2017-09-28,Before 2023,Sri Lanka,3,17,caught,MDK Perera,N Dickwella,1,16,3
+Test,1120285,2017-10-06,Before 2023,Sri Lanka,1,45,caught,HMRKB Herath,S Samarawickrama,1,23,8
+Test,1120285,2017-10-06,Before 2023,Sri Lanka,3,33,caught,MDK Perera,JK Silva,1,2,0
+ODI,1120286,2017-10-13,Before 2023,Sri Lanka,0,49,caught,RAS Lakmal,BKG Mendis,1,131,103
+ODI,1120287,2017-10-16,Before 2023,Sri Lanka,0,50,caught,PLS Gamage,BKG Mendis,1,133,101
+ODI,1120288,2017-10-18,Before 2023,Sri Lanka,1,30,bowled,PLS Gamage,,1,39,30
+T20I,1120291,2017-10-26,Before 2023,Sri Lanka,1,6,stumped,SS Pathirana,S Samarawickrama,1,8,1
+T20I,1120292,2017-10-27,Before 2023,Sri Lanka,1,5,lbw,I Udana,,1,2,1
+ODI,1115802,2018-01-06,Before 2023,New Zealand,1,1,lbw,TG Southee,,1,1,0
+ODI,1115803,2018-01-09,Before 2023,New Zealand,0,11,caught,LH Ferguson,LRPL Taylor,1,17,10
+ODI,1115804,2018-01-13,Before 2023,New Zealand,1,13,run out,C Munro,,1,28,8
+ODI,1115805,2018-01-16,Before 2023,New Zealand,0,5,caught,TG Southee,TWM Latham,1,9,3
+ODI,1115806,2018-01-19,Before 2023,New Zealand,1,8,caught,MJ Henry,MJ Guptill,1,21,10
+T20I,1115807,2018-01-22,Before 2023,New Zealand,0,20,caught,C Munro,TC Bruce,1,41,41
+T20I,1115809,2018-01-28,Before 2023,New Zealand,0,9,caught,IS Sodhi,KS Williamson,1,17,18
+T20I,1140069,2018-04-01,Before 2023,West Indies,0,5,lbw,RR Emrit,,1,13,17
+T20I,1140071,2018-04-03,Before 2023,West Indies,1,13,caught,OF Smith,CAK Walton,1,40,51
+Test,1127284,2018-05-11,Before 2023,Ireland,0,39,caught,TJ Murtagh,PR Stirling,1,25,14
+Test,1127284,2018-05-11,Before 2023,Ireland,3,38,run out,SR Thompson,,0,114,59
+Test,1119535,2018-05-24,Before 2023,England,1,85,retired hurt,BA Stokes,,1,120,68
+ODI,1142920,2018-07-13,Before 2023,Zimbabwe,0,34,caught,WP Masakadza,CJ Chibhabha,1,34,30
+ODI,1153244,2018-09-16,Before 2023,Hong Kong,1,21,caught,Ehsan Khan,SS McKechnie,1,36,33
+ODI,1153247,2018-09-19,Before 2023,India,0,22,bowled,Kuldeep Yadav,,1,62,47
+ODI,1153251,2018-09-23,Before 2023,India,0,16,run out,RA Jadeja,,0,25,9
+ODI,1153254,2018-09-26,Before 2023,Bangladesh,1,2,lbw,Mustafizur Rahman,,1,3,1
+Test,1157370,2018-10-07,Before 2023,Australia,0,147,run out,JM Holland,,0,11,4
+Test,1157371,2018-10-16,Before 2023,Australia,0,22,bowled,NM Lyon,,1,2,0
+Test,1157371,2018-10-16,Before 2023,Australia,2,110,lbw,MR Marsh,,1,171,99
+T20I,1157373,2018-10-26,Before 2023,Australia,0,16,caught,DJM Short,AJ Finch,1,44,45
+T20I,1157374,2018-10-28,Before 2023,Australia,0,14,bowled,AJ Tye,,1,40,50
+T20I,1157375,2018-10-31,Before 2023,New Zealand,0,3,caught,AF Milne,TL Seifert,1,9,7
+T20I,1157376,2018-11-02,Before 2023,New Zealand,1,13,caught,TG Southee,LH Ferguson,1,41,40
+T20I,1157377,2018-11-04,Before 2023,New Zealand,0,17,caught,C de Grandhomme,TG Southee,1,58,79
+ODI,1157378,2018-11-07,Before 2023,New Zealand,1,3,caught,TA Boult,LRPL Taylor,1,1,0
+ODI,1157379,2018-11-09,Before 2023,New Zealand,1,29,caught,LH Ferguson,HM Nicholls,1,50,46
+ODI,1157380,2018-11-11,Before 2023,New Zealand,0,49,caught,TA Boult,HM Nicholls,1,100,92
+Test,1157381,2018-11-16,Before 2023,New Zealand,1,84,caught,TA Boult,BJ Watling,1,109,62
+Test,1157381,2018-11-16,Before 2023,New Zealand,3,43,run out,AY Patel,,1,21,13
+Test,1157383,2018-12-03,Before 2023,New Zealand,1,119,bowled,WER Somerville,,1,25,14
+Test,1157383,2018-12-03,Before 2023,New Zealand,3,55,caught,AY Patel,TG Southee,1,114,51
+Test,1144153,2018-12-26,Before 2023,South Africa,0,46,caught,K Rabada,F du Plessis,1,79,71
+Test,1144153,2018-12-26,Before 2023,South Africa,2,45,bowled,K Rabada,,1,24,6
+Test,1144154,2019-01-03,Before 2023,South Africa,0,20,caught,D Olivier,F du Plessis,1,5,2
+Test,1144154,2019-01-03,Before 2023,South Africa,2,68,caught,K Rabada,HM Amla,1,87,72
+Test,1144155,2019-01-11,Before 2023,South Africa,1,45,caught,D Olivier,K Rabada,1,55,49
+Test,1144155,2019-01-11,Before 2023,South Africa,3,43,caught,D Olivier,Q de Kock,1,29,21
+ODI,1144156,2019-01-19,Before 2023,South Africa,1,28,bowled,RR Hendricks,,1,69,49
+ODI,1144157,2019-01-22,Before 2023,South Africa,0,9,caught,K Rabada,AL Phehlukwayo,1,15,12
+ODI,1144158,2019-01-25,Before 2023,South Africa,0,27,lbw,DW Steyn,,1,72,69
+ODI,1144160,2019-01-30,Before 2023,South Africa,0,13,bowled,D Pretorius,,1,25,24
+T20I,1144161,2019-02-01,Before 2023,South Africa,1,11,run out,AL Phehlukwayo,,0,27,38
+T20I,1144162,2019-02-03,Before 2023,South Africa,1,17,caught,BE Hendricks,CJ Dala,1,58,90
+T20I,1144163,2019-02-06,Before 2023,South Africa,0,3,caught,CH Morris,JN Malan,1,11,23
+T20I,1152840,2019-05-05,Before 2023,England,0,16,run out,JC Archer,,1,42,65
+ODI,1152841,2019-05-08,Before 2023,England,0,12,caught,LE Plunkett,JC Buttler,1,20,16
+ODI,1152842,2019-05-11,Before 2023,England,1,34,caught and bowled,AU Rashid,,1,52,51
+ODI,1152843,2019-05-14,Before 2023,England,0,5,bowled,CR Woakes,,1,11,15
+ODI,1152844,2019-05-17,Before 2023,England,0,40,caught,TK Curran,JC Archer,1,112,115
+ODI,1152845,2019-05-19,Before 2023,England,1,27,run out,AU Rashid,,0,83,80
+ODI,1144484,2019-05-31,Before 2023,West Indies,0,14,caught,O Thomas,SD Hope,1,33,22
+ODI,1144488,2019-06-03,Before 2023,England,0,33,caught,MM Ali,CR Woakes,1,66,63
+ODI,1144499,2019-06-12,Before 2023,Australia,1,11,caught,NM Coulter-Nile,KW Richardson,1,28,30
+ODI,1144504,2019-06-16,Before 2023,India,1,24,bowled,Kuldeep Yadav,,1,57,48
+ODI,1144512,2019-06-23,Before 2023,South Africa,0,42,caught,AL Phehlukwayo,L Ngidi,1,80,69
+ODI,1144525,2019-07-05,Before 2023,Bangladesh,0,32,lbw,Mohammad Saifuddin,,1,98,96
+ODI,1198487,2019-09-30,Before 2023,Sri Lanka,0,46,caught,CBRLS Kumara,PWH de Silva,1,105,115
+ODI,1198488,2019-10-02,Before 2023,Sri Lanka,1,30,lbw,N Pradeep,,1,26,31
+T20I,1198489,2019-10-05,Before 2023,Sri Lanka,1,2,caught,N Pradeep,M Bhanuka,1,10,13
+T20I,1198490,2019-10-07,Before 2023,Sri Lanka,1,4,bowled,N Pradeep,,1,10,3
+T20I,1198491,2019-10-09,Before 2023,Sri Lanka,1,12,caught,CBRLS Kumara,S Samarawickrama,1,32,27
+T20I,1183528,2019-11-05,Before 2023,Australia,0,16,run out,AC Agar,,1,38,50
+T20I,1183529,2019-11-08,Before 2023,Australia,0,3,lbw,MA Starc,,1,7,6
+Test,1183530,2019-11-21,Before 2023,Australia,0,40,caught,JR Hazlewood,JA Burns,1,4,1
+Test,1183530,2019-11-21,Before 2023,Australia,2,64,caught,NM Lyon,TD Paine,1,173,104
+Test,1183531,2019-11-29,Before 2023,Australia,1,66,caught,MA Starc,TD Paine,1,132,97
+Test,1183531,2019-11-29,Before 2023,Australia,2,10,caught,JR Hazlewood,TD Paine,1,12,8
+Test,1206636,2019-12-19,Before 2023,Sri Lanka,0,40,stumped,L Embuldeniya,N Dickwella,1,96,60
+T20I,1213058,2020-01-24,Before 2023,Bangladesh,1,1,caught,Shafiul Islam,Liton Das,1,2,0
+Test,1213062,2020-02-07,Before 2023,Bangladesh,1,89,caught,Abu Jayed,Mohammad Mithun,1,193,143
+Test,1198241,2020-08-05,Before 2023,England,0,50,caught,JM Anderson,JE Root,1,106,69
+Test,1198241,2020-08-05,Before 2023,England,2,20,caught,CR Woakes,BA Stokes,1,20,5
+Test,1198242,2020-08-13,Before 2023,England,0,64,caught,SCJ Broad,JC Buttler,1,127,47
+Test,1198243,2020-08-21,Before 2023,England,1,11,lbw,JM Anderson,,1,26,11
+T20I,1198245,2020-08-30,Before 2023,England,0,13,caught,AU Rashid,SW Billings,1,44,56
+T20I,1198246,2020-09-01,Before 2023,England,0,5,bowled,TK Curran,,1,18,21
+ODI,1233461,2020-10-30,Before 2023,Zimbabwe,0,18,caught,B Muzarabani,BRM Taylor,1,18,19
+ODI,1233463,2020-11-03,Before 2023,Zimbabwe,1,49,caught,B Muzarabani,BRM Taylor,1,125,125
+T20I,1233464,2020-11-07,Before 2023,Zimbabwe,1,17,caught,TL Chatara,W Madhevere,1,55,82
+T20I,1233465,2020-11-08,Before 2023,Zimbabwe,1,13,caught,B Muzarabani,E Chigumbura,1,28,51
+Test,1243017,2021-01-26,Before 2023,South Africa,1,16,lbw,KA Maharaj,,1,30,7
+Test,1243017,2021-01-26,Before 2023,South Africa,3,23,lbw,KA Maharaj,,1,39,30
+Test,1243018,2021-02-04,Before 2023,South Africa,0,59,caught,A Nortje,F du Plessis,1,127,77
+Test,1243018,2021-02-04,Before 2023,South Africa,2,23,lbw,KA Maharaj,,1,17,8
+T20I,1243019,2021-02-11,Before 2023,South Africa,0,1,run out,BC Fortuin,,1,1,0
+T20I,1243020,2021-02-13,Before 2023,South Africa,0,2,lbw,D Pretorius,,1,4,5
+T20I,1243021,2021-02-14,Before 2023,South Africa,1,14,bowled,D Pretorius,,1,30,44
+ODI,1251572,2021-04-02,Before 2023,South Africa,1,32,caught,A Nortje,Q de Kock,1,104,103
+ODI,1251573,2021-04-04,Before 2023,South Africa,1,11,caught,A Nortje,T Bavuma,1,33,31
+ODI,1251574,2021-04-07,Before 2023,South Africa,0,50,caught,AL Phehlukwayo,K Verreynne,1,82,94
+T20I,1251575,2021-04-10,Before 2023,South Africa,1,5,caught,BE Hendricks,LB Williams,1,14,14
+T20I,1251576,2021-04-12,Before 2023,South Africa,0,18,bowled,SSB Magala,,1,50,50
+T20I,1251577,2021-04-14,Before 2023,South Africa,1,18,caught,LB Williams,H Klaasen,1,59,122
+T20I,1251578,2021-04-16,Before 2023,South Africa,1,10,caught,LB Williams,T Shamsi,1,23,24
+T20I,1257183,2021-04-21,Before 2023,Zimbabwe,0,2,caught,B Muzarabani,RP Burl,1,4,2
+T20I,1257184,2021-04-23,Before 2023,Zimbabwe,1,16,caught,LM Jongwe,W Madhevere,1,45,41
+T20I,1257185,2021-04-25,Before 2023,Zimbabwe,0,20,caught,LM Jongwe,RP Burl,1,46,52
+Test,1257186,2021-04-29,Before 2023,Zimbabwe,1,66,caught,DT Tiripano,R Kaia,1,1,0
+Test,1257187,2021-05-07,Before 2023,Zimbabwe,0,85,caught,B Muzarabani,KT Kasuza,1,8,2
+ODI,1239537,2021-07-08,Before 2023,England,0,1,caught,S Mahmood,Z Crawley,1,2,0
+ODI,1239538,2021-07-10,Before 2023,England,1,5,lbw,S Mahmood,,1,15,19
+ODI,1239539,2021-07-13,Before 2023,England,0,50,caught,BA Carse,DJ Malan,1,139,158
+T20I,1239540,2021-07-16,Before 2023,England,0,17,caught,DJ Willey,JM Bairstow,1,49,85
+T20I,1239541,2021-07-18,Before 2023,England,1,6,caught,S Mahmood,DJ Malan,1,16,22
+T20I,1239542,2021-07-20,Before 2023,England,0,6,stumped,AU Rashid,JC Buttler,1,13,11
+T20I,1263165,2021-07-31,Before 2023,West Indies,0,17,caught,JO Holder,N Pooran,1,40,51
+Test,1263169,2021-08-12,Before 2023,West Indies,0,33,caught,KAJ Roach,J Da Silva,1,64,30
+Test,1263169,2021-08-12,Before 2023,West Indies,2,77,caught,KR Mayers,JO Holder,1,160,55
+Test,1263170,2021-08-20,Before 2023,West Indies,0,61,caught,KAJ Roach,JO Holder,1,174,75
+Test,1263170,2021-08-20,Before 2023,West Indies,2,28,caught,AS Joseph,NE Bonner,1,41,33
+T20I,1273730,2021-10-26,Before 2023,New Zealand,1,6,bowled,TG Southee,,1,11,9
+T20I,1273742,2021-11-02,Before 2023,Namibia,0,15,caught,D Wiese,JN Frylinck,1,49,70
+T20I,1273752,2021-11-07,Before 2023,Scotland,0,18,caught,CN Greaves,HG Munsey,1,47,66
+T20I,1273755,2021-11-11,Before 2023,Australia,0,10,caught,A Zampa,DA Warner,1,34,39
+T20I,1277974,2021-11-19,Before 2023,Bangladesh,1,4,bowled,Taskin Ahmed,,1,10,7
+T20I,1277975,2021-11-20,Before 2023,Bangladesh,1,3,bowled,Mustafizur Rahman,,1,5,1
+T20I,1277976,2021-11-22,Before 2023,Bangladesh,1,7,caught,Aminul Islam,Mohammad Naim,1,25,19
+Test,1277977,2021-11-26,Before 2023,Bangladesh,1,73,bowled,Mehedi Hasan Miraz,,1,46,10
+Test,1277978,2021-12-04,Before 2023,Bangladesh,0,68,lbw,Khaled Ahmed,,1,126,76
+T20I,1287773,2021-12-13,Before 2023,West Indies,0,1,caught,AJ Hosein,SD Hope,1,2,0
+T20I,1287774,2021-12-14,Before 2023,West Indies,0,3,run out,AJ Hosein,N Pooran; HR Walsh,0,7,7
+T20I,1287775,2021-12-16,Before 2023,West Indies,1,16,caught,OF Smith,R Shepherd,1,53,79
+Test,1288310,2022-03-04,Before 2023,Australia,0,148,run out,NM Lyon,M Labuschagne,1,82,36
+Test,1288311,2022-03-12,Before 2023,Australia,1,47,caught,MJ Swepson,UT Khawaja,1,79,36
+Test,1288311,2022-03-12,Before 2023,Australia,3,160,caught,NM Lyon,M Labuschagne,1,425,196
+Test,1288312,2022-03-21,Before 2023,Australia,1,117,lbw,MA Starc,,1,131,67
+Test,1288312,2022-03-21,Before 2023,Australia,3,84,caught,NM Lyon,SPD Smith,1,104,55
+ODI,1288313,2022-03-29,Before 2023,Australia,1,25,lbw,MJ Swepson,,1,72,57
+ODI,1288314,2022-03-31,Before 2023,Australia,1,45,caught,NT Ellis,M Labuschagne,1,83,114
+T20I,1288316,2022-04-05,Before 2023,Australia,0,16,caught,A Zampa,NT Ellis,1,46,66
+ODI,1315038,2022-06-08,Before 2023,West Indies,1,42,caught,AS Joseph,KR Mayers,1,107,103
+ODI,1315039,2022-06-10,Before 2023,West Indies,0,36,caught and bowled,AJ Hosein,,1,93,77
+ODI,1315040,2022-06-12,Before 2023,West Indies,0,18,lbw,HR Walsh,,1,3,1
+Test,1320953,2022-07-16,Before 2023,Sri Lanka,1,91,lbw,M Theekshana,,1,244,119
+Test,1320953,2022-07-16,Before 2023,Sri Lanka,3,79,bowled,NGRP Jayasuriya,,1,104,55
+Test,1320954,2022-07-24,Before 2023,Sri Lanka,1,10,bowled,NGRP Jayasuriya,,1,34,16
+Test,1320954,2022-07-24,Before 2023,Sri Lanka,3,66,lbw,NGRP Jayasuriya,,1,146,81
+ODI,1311737,2022-08-16,Before 2023,Netherlands,0,35,caught,LV van Beek,TLW Cooper,1,85,74
+ODI,1311738,2022-08-18,Before 2023,Netherlands,1,23,caught,A Dutt,BFW de Leede,1,65,57
+ODI,1311739,2022-08-21,Before 2023,Netherlands,0,43,caught and bowled,A Dutt,,1,125,91
+T20I,1327270,2022-08-28,Before 2023,India,0,3,caught,B Kumar,Arshdeep Singh,1,9,10
+T20I,1327274,2022-09-02,Before 2023,Hong Kong,0,3,caught and bowled,Ehsan Khan,,1,8,9
+T20I,1327276,2022-09-04,Before 2023,India,1,4,caught,Ravi Bishnoi,RG Sharma,1,10,14
+T20I,1327280,2022-09-09,Before 2023,Sri Lanka,0,11,bowled,PWH de Silva,,1,29,30
+T20I,1327281,2022-09-11,Before 2023,Sri Lanka,1,4,caught,PM Liyanagamage,D Madushanka,1,6,5
+T20I,1327228,2022-09-20,Before 2023,England,0,10,bowled,AU Rashid,,1,24,31
+T20I,1327230,2022-09-23,Before 2023,England,1,3,caught,MA Wood,RJW Topley,1,6,8
+T20I,1327231,2022-09-25,Before 2023,England,0,12,caught,LA Dawson,BM Duckett,1,28,36
+T20I,1327232,2022-09-28,Before 2023,England,0,3,caught,MA Wood,BM Duckett,1,12,9
+T20I,1327234,2022-10-02,Before 2023,England,1,1,caught,CR Woakes,HC Brook,1,4,4
+T20I,1322334,2022-10-07,Before 2023,Bangladesh,0,8,caught,Mehedi Hasan Miraz,Mustafizur Rahman,1,25,22
+T20I,1322337,2022-10-11,Before 2023,New Zealand,0,11,caught,MG Bracewell,DP Conway,1,23,21
+T20I,1322339,2022-10-13,Before 2023,Bangladesh,1,13,caught,Hasan Mahmud,Mosaddek Hossain,1,40,55
+T20I,1322340,2022-10-14,Before 2023,New Zealand,1,5,caught,MG Bracewell,KS Williamson,1,14,15
+T20I,1298150,2022-10-23,Before 2023,India,0,2,lbw,Arshdeep Singh,,1,1,0
+T20I,1298158,2022-10-27,Before 2023,Zimbabwe,1,4,caught,B Evans,RP Burl,1,9,4
+T20I,1298163,2022-10-30,Before 2023,Netherlands,1,2,run out,PA van Meekeren,RE van der Merwe,1,5,4
+T20I,1298170,2022-11-03,Before 2023,South Africa,0,6,caught,L Ngidi,K Rabada,1,15,6
+T20I,1298175,2022-11-06,Before 2023,Bangladesh,1,11,caught,Nasum Ahmed,Mustafizur Rahman,1,33,25
+T20I,1298177,2022-11-09,Before 2023,New Zealand,1,13,caught,TA Boult,DJ Mitchell,1,42,53
+T20I,1298179,2022-11-13,Before 2023,England,0,12,caught and bowled,AU Rashid,,1,28,32
+Test,1330871,2022-12-01,Before 2023,England,1,127,caught,WG Jacks,MJ Leach,1,168,136
+Test,1330871,2022-12-01,Before 2023,England,3,6,caught,BA Stokes,OJ Pope,1,5,4
+Test,1330872,2022-12-09,Before 2023,England,1,35,bowled,OE Robinson,,1,95,75
+Test,1330872,2022-12-09,Before 2023,England,3,19,bowled,OE Robinson,,1,10,1
+Test,1330873,2022-12-17,Before 2023,England,0,59,run out,Rehan Ahmed,HC Brook; BT Foakes,0,123,78
+Test,1330873,2022-12-17,Before 2023,England,2,53,caught,Rehan Ahmed,OJ Pope,1,104,54
+Test,1339609,2022-12-26,Before 2023,New Zealand,0,91,caught,TG Southee,TA Blundell,1,280,161
+Test,1339609,2022-12-26,Before 2023,New Zealand,2,40,lbw,IS Sodhi,,1,21,14
+Test,1339610,2023-01-02,2023-2026,New Zealand,1,25,run out,MG Bracewell,HM Nicholls; MG Bracewell,0,41,24
+Test,1339610,2023-01-02,2023-2026,New Zealand,3,23,caught,MG Bracewell,TWM Latham,1,41,27
+ODI,1339611,2023-01-09,2023-2026,New Zealand,1,37,stumped,GD Phillips,TWM Latham,1,82,66
+ODI,1339612,2023-01-11,2023-2026,New Zealand,1,43,stumped,IS Sodhi,TWM Latham,1,114,79
+ODI,1339613,2023-01-13,2023-2026,New Zealand,0,7,stumped,MG Bracewell,TWM Latham,1,13,4
+T20I,1339614,2023-04-14,2023-2026,New Zealand,0,5,bowled,AF Milne,,1,7,9
+T20I,1339616,2023-04-17,2023-2026,New Zealand,1,2,caught,AF Milne,R Ravindra,1,6,1
+T20I,1339618,2023-04-24,2023-2026,New Zealand,0,6,caught,BM Tickner,WA Young,1,18,19
+ODI,1339619,2023-04-27,2023-2026,New Zealand,1,36,caught,AF Milne,TWM Latham,1,46,49
+ODI,1339620,2023-04-29,2023-2026,New Zealand,1,30,caught,IS Sodhi,CJ Bowes,1,66,65
+ODI,1339621,2023-05-03,2023-2026,New Zealand,0,29,bowled,MJ Henry,,1,62,54
+ODI,1339622,2023-05-05,2023-2026,New Zealand,0,48,caught,BG Lister,CE McConchie,1,117,107
+ODI,1339623,2023-05-07,2023-2026,New Zealand,1,9,caught,HB Shipley,CE McConchie,1,5,1
+Test,1385685,2023-07-16,2023-2026,Sri Lanka,1,15,caught,NGRP Jayasuriya,S Samarawickrama,1,16,13
+Test,1385685,2023-07-16,2023-2026,Sri Lanka,3,21,lbw,NGRP Jayasuriya,,1,28,24
+Test,1385686,2023-07-24,2023-2026,Sri Lanka,1,48,lbw,NGRP Jayasuriya,,1,75,39
+ODI,1388392,2023-08-30,2023-2026,Nepal,0,50,caught,Sompal Kami,S Jora,1,131,151
+ODI,1388401,2023-09-06,2023-2026,Bangladesh,1,16,bowled,Taskin Ahmed,,1,22,17
+ODI,1388406,2023-09-10,2023-2026,India,1,11,bowled,HH Pandya,,1,24,10
+ODI,1388410,2023-09-14,2023-2026,Sri Lanka,0,16,stumped,DN Wellalage,BKG Mendis,1,35,29
+ODI,1384393,2023-10-06,2023-2026,Netherlands,0,9,caught,CN Ackermann,Saqib Zulfiqar,1,18,5
+ODI,1384399,2023-10-10,2023-2026,Sri Lanka,1,8,caught,D Madushanka,S Samarawickrama,1,15,10
+ODI,1384403,2023-10-14,2023-2026,India,0,30,bowled,Mohammed Siraj,,1,58,50
+ODI,1384409,2023-10-20,2023-2026,Australia,1,27,caught,A Zampa,PJ Cummins,1,14,18
+ODI,1384417,2023-10-27,2023-2026,South Africa,0,28,caught,T Shamsi,Q de Kock,1,65,50
+ODI,1384422,2023-10-31,2023-2026,Bangladesh,1,26,caught,Mehedi Hasan Miraz,Mahmudullah,1,16,9
+ODI,1384435,2023-11-11,2023-2026,England,1,14,caught,AAP Atkinson,AU Rashid,1,45,38
+Test,1375842,2023-12-14,2023-2026,Australia,1,71,caught,MR Marsh,AT Carey,1,54,21
+Test,1375842,2023-12-14,2023-2026,Australia,3,15,caught,PJ Cummins,AT Carey,1,37,14
+Test,1375843,2023-12-26,2023-2026,Australia,1,37,bowled,PJ Cummins,,1,7,1
+Test,1375843,2023-12-26,2023-2026,Australia,3,41,bowled,JR Hazlewood,,1,79,41
+Test,1375844,2024-01-03,2023-2026,Australia,0,11,lbw,PJ Cummins,,1,40,26
+Test,1375844,2024-01-03,2023-2026,Australia,2,21,caught,TM Head,AT Carey,1,52,23
+T20I,1388216,2024-01-12,2023-2026,New Zealand,1,17,caught,BV Sears,KS Williamson,1,35,57
+T20I,1388217,2024-01-14,2023-2026,New Zealand,1,18,caught,BV Sears,TG Southee,1,43,66
+T20I,1388218,2024-01-17,2023-2026,New Zealand,1,16,caught,IS Sodhi,GD Phillips,1,37,58
+T20I,1388219,2024-01-19,2023-2026,New Zealand,0,7,caught,AF Milne,GD Phillips,1,11,19
+T20I,1388220,2024-01-21,2023-2026,New Zealand,0,10,caught,IS Sodhi,GD Phillips,1,24,13
+T20I,1424830,2024-04-20,2023-2026,New Zealand,1,5,stumped,MG Bracewell,TL Seifert,1,13,14
+T20I,1424831,2024-04-21,2023-2026,New Zealand,0,11,caught,MG Bracewell,JA Duffy,1,29,37
+T20I,1424832,2024-04-25,2023-2026,New Zealand,1,2,caught,W O'Rourke,D Foxcroft,1,4,5
+T20I,1424833,2024-04-27,2023-2026,New Zealand,0,15,bowled,BV Sears,,1,44,69
+T20I,1426830,2024-05-10,2023-2026,Ireland,0,15,caught,CA Young,MR Adair,1,43,57
+T20I,1426831,2024-05-12,2023-2026,Ireland,1,2,caught,GI Hume,L Tucker,1,4,0
+T20I,1426832,2024-05-14,2023-2026,Ireland,1,16,caught,CA Young,C Campher,1,42,75
+T20I,1385688,2024-05-25,2023-2026,England,1,9,lbw,MM Ali,,1,26,32
+T20I,1385690,2024-05-30,2023-2026,England,0,6,caught,JC Archer,AU Rashid,1,22,36
+T20I,1415711,2024-06-06,2023-2026,United States of America,0,16,lbw,Jasdeep Singh,,1,43,44
+T20I,1415719,2024-06-09,2023-2026,India,1,5,caught,JJ Bumrah,SA Yadav,1,10,13
+T20I,1415722,2024-06-11,2023-2026,Canada,1,15,caught,D Heyliger,S Movva,1,33,33
+Test,1442213,2024-08-21,2023-2026,Bangladesh,0,9,caught,Shoriful Islam,Liton Das,1,2,0
+Test,1442213,2024-08-21,2023-2026,Bangladesh,2,26,bowled,Nahid Rana,,1,50,22
+Test,1442214,2024-08-30,2023-2026,Bangladesh,0,54,lbw,Shakib Al Hasan,,1,77,31
+Test,1442214,2024-08-30,2023-2026,Bangladesh,2,19,caught,Nahid Rana,Shadman Islam,1,18,11
+Test,1442215,2024-10-07,2023-2026,England,0,85,lbw,CR Woakes,,1,71,30
+Test,1442215,2024-10-07,2023-2026,England,2,12,caught,AAP Atkinson,JL Smith,1,15,5
+ODI,1426549,2024-11-04,2023-2026,Australia,0,18,bowled,A Zampa,,1,44,37
+T20I,1426552,2024-11-14,2023-2026,Australia,1,3,caught,NT Ellis,J Fraser-McGurk,1,2,3
+T20I,1426553,2024-11-16,2023-2026,Australia,1,2,caught,XC Bartlett,NT Ellis,1,3,3
+T20I,1426554,2024-11-18,2023-2026,Australia,0,13,bowled,A Zampa,,1,28,41
+T20I,1432211,2024-12-10,2023-2026,South Africa,1,3,caught,KT Maphaka,A Simelane,1,4,0
+T20I,1432212,2024-12-13,2023-2026,South Africa,0,12,caught,GF Linde,D Ferreira,1,20,31
+ODI,1432214,2024-12-17,2023-2026,South Africa,1,15,caught,OEG Baartman,M Jansen,1,38,23
+ODI,1432215,2024-12-19,2023-2026,South Africa,0,33,caught,AL Phehlukwayo,AK Markram,1,95,73
+ODI,1432216,2024-12-22,2023-2026,South Africa,0,23,caught,KT Maphaka,DA Miller,1,71,52
+Test,1432217,2024-12-26,2023-2026,South Africa,0,18,caught,D Paterson,AK Markram,1,11,4
+Test,1432217,2024-12-26,2023-2026,South Africa,2,37,caught,M Jansen,C Bosch,1,85,50
+Test,1432218,2025-01-03,2023-2026,South Africa,1,35,caught,KT Maphaka,K Verreynne,1,127,58
+Test,1432218,2025-01-03,2023-2026,South Africa,2,47,caught,M Jansen,DG Bedingham,1,124,81
+Test,1442218,2025-01-17,2023-2026,West Indies,0,14,caught,JNT Seales,TA Imlach,1,20,8
+Test,1442218,2025-01-17,2023-2026,West Indies,2,20,lbw,JA Warrican,,1,11,5
+Test,1442219,2025-01-25,2023-2026,West Indies,1,7,bowled,G Motie,,1,5,1
+Test,1442219,2025-01-25,2023-2026,West Indies,3,21,caught,K Sinclair,A Athanaze,1,67,31
+ODI,1442220,2025-02-08,2023-2026,New Zealand,1,10,caught,MG Bracewell,GD Phillips,1,23,10
+ODI,1442222,2025-02-12,2023-2026,South Africa,1,7,lbw,PWA Mulder,,1,19,23
+ODI,1442223,2025-02-14,2023-2026,New Zealand,0,12,caught and bowled,NG Smith,,1,34,29
+ODI,1466414,2025-02-19,2023-2026,New Zealand,1,34,caught,MJ Santner,KS Williamson,1,90,64
+ODI,1466418,2025-02-23,2023-2026,India,0,9,caught,HH Pandya,KL Rahul,1,26,23
+ODI,1443554,2025-03-29,2023-2026,New Zealand,1,39,caught,W O'Rourke,DJ Mitchell,1,83,78
+ODI,1443555,2025-04-02,2023-2026,New Zealand,1,4,caught,JA Duffy,HM Nicholls,1,3,1
+ODI,1443556,2025-04-05,2023-2026,New Zealand,1,24,caught,DJ Mitchell,TL Seifert,1,58,50
+ODI,1472528,2025-08-08,2023-2026,West Indies,1,24,stumped,G Motie,SD Hope,1,64,47
+ODI,1472529,2025-08-10,2023-2026,West Indies,0,9,bowled,JNT Seales,,1,3,0
+ODI,1472530,2025-08-12,2023-2026,West Indies,1,9,lbw,JNT Seales,,1,23,9
+Test,1501893,2025-10-12,2023-2026,South Africa,0,60,lbw,SR Harmer,,1,48,23
+Test,1501893,2025-10-12,2023-2026,South Africa,2,31,lbw,K Rabada,,1,72,42
+Test,1501894,2025-10-20,2023-2026,South Africa,0,56,caught,KA Maharaj,T de Zorzi,1,22,16
+Test,1501894,2025-10-20,2023-2026,South Africa,2,36,lbw,SR Harmer,,1,87,50
+T20I,1501895,2025-10-28,2023-2026,South Africa,1,6,caught,C Bosch,RR Hendricks,1,2,0
+T20I,1501897,2025-11-01,2023-2026,South Africa,1,17,caught,C Bosch,RR Hendricks,1,47,68
+ODI,1501898,2025-11-04,2023-2026,South Africa,1,20,lbw,BC Fortuin,,1,12,7
+ODI,1501899,2025-11-06,2023-2026,South Africa,0,5,caught,N Burger,D Ferreira,1,13,11
+ODI,1501900,2025-11-08,2023-2026,South Africa,1,11,run out,BC Fortuin,Q de Kock; C Bosch,0,32,27
+ODI,1502167,2025-11-11,2023-2026,Sri Lanka,0,24,bowled,PWH de Silva,,1,51,29
+ODI,1502169,2025-11-16,2023-2026,Sri Lanka,1,21,bowled,JDF Vandersay,,1,52,34
+T20I,1502048,2025-11-18,2023-2026,Zimbabwe,1,5,lbw,B Evans,,1,3,0
+T20I,1502050,2025-11-22,2023-2026,Sri Lanka,1,14,bowled,PVD Chameera,,1,22,16
+T20I,1502051,2025-11-23,2023-2026,Zimbabwe,0,18,caught,Sikandar Raza,B Evans,1,52,74
+T20I,1502053,2025-11-27,2023-2026,Sri Lanka,1,4,lbw,PVD Chameera,,1,2,0
+T20I,1519636,2026-01-29,2023-2026,Australia,0,14,lbw,A Zampa,,1,20,24
+T20I,1519637,2026-01-31,2023-2026,Australia,0,8,lbw,A Zampa,,1,5,2
+T20I,1512719,2026-02-07,2023-2026,Netherlands,1,13,caught,RE van der Merwe,K Klein,1,18,15
+T20I,1512730,2026-02-10,2023-2026,United States of America,0,15,caught,Mohammad Mohsin,Milind Kumar,1,32,46
+T20I,1512745,2026-02-15,2023-2026,India,1,5,bowled,AR Patel,,1,7,5
+T20I,1512763,2026-02-24,2023-2026,England,0,11,bowled,J Overton,,1,24,25
+Test,1532487,2026-05-16,2023-2026,Bangladesh,1,40,caught,Nahid Rana,Mushfiqur Rahim,1,84,68
+Test,1532487,2026-05-16,2023-2026,Bangladesh,3,35,caught,Taijul Islam,Liton Das,1,52,47
+ODI,1535645,2026-05-30,2023-2026,Australia,1,39,bowled,NT Ellis,,1,94,69
+ODI,1535646,2026-06-02,2023-2026,Australia,1,5,lbw,NT Ellis,,1,16,16
+ODI,1535647,2026-06-04,2023-2026,Australia,1,30,bowled,MP Kuhnemann,,1,84,40
+Test,1538630,2026-07-25,2023-2026,West Indies,1,46,caught,JNT Seales,SD Hope,1,38,23
+Test,1538631,2026-08-02,2023-2026,West Indies,1,75,run out,JA Warrican,BA King,1,147,88
+Test,1496583,2026-08-27,2023-2026,England,1,17,caught,JC Tongue,JM Cox,1,10,8
+Test,1496583,2026-08-27,2023-2026,England,3,8,caught,JC Archer,JM Cox,1,8,6
+Test,1496584,2026-09-09,2023-2026,England,0,15,bowled,JC Tongue,,1,18,7
+Test,1496584,2026-09-09,2023-2026,England,2,63,caught,JC Tongue,JM Cox,1,103,76
+ODI,1550713,2026-10-18,2023-2026,Sri Lanka,0,20,caught,E Malinga,P Rathnayake,1,57,45
+ODI,1550714,2026-10-20,2023-2026,England,0,15,bowled,WG Jacks,,1,52,34
+ODI,1550716,2026-10-25,2023-2026,England,1,7,bowled,AAP Atkinson,,1,12,10
+ODI,1550717,2026-10-27,2023-2026,Sri Lanka,0,14,lbw,E Malinga,,1,33,29
+ODI,1550719,2026-10-31,2023-2026,Sri Lanka,1,4,caught,D Madushanka,P Rathnayake,1,5,0
+Test,1550711,2026-11-09,2023-2026,Sri Lanka,0,35,caught,D Madushanka,BKG Mendis,1,58,50
+Test,1550711,2026-11-09,2023-2026,Sri Lanka,2,37,caught,RMMP Rathnayake,LU Igalagamage,1,48,34
+Test,1550712,2026-11-17,2023-2026,Sri Lanka,1,36,bowled,CBRLS Kumara,,1,9,8
