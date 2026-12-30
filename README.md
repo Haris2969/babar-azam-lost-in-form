@@ -1,56 +1,134 @@
-# LOST IN FORM — Babar Azam, chart-first (since 2023)
+# LOST IN FORM — Babar Azam Performance Analysis (Since 2023)
 
-**Publisher: Haris Ali Paracha · H. Consultation** — Power BI portfolio case study. Data checked **30 Dec 2026**. **Preview only — not published.** Chart-first, recruiter upgrade: 39 charts, working format/era slicers, hover tooltips with exact values, rolling-form drill (metric × 5/10/20-innings window), era scorecard table and data-quality panel; every calculation shown with its formula.
+An interactive Power BI dashboard that analyses Babar Azam's form decline since 2023 across Test, ODI (One Day International) and T20I (Twenty20 International) cricket, acting as a cricket analyst: where he is lacking, what caused the loss of form, and where he can improve. Every claim is tied to verified data checked 30 Dec 2026.
 
-## Diagnosis in one line
-Not slower — out earlier. ODI (One Day International) strike rotation collapsed; Test and T20I (Twenty20 International) tempo held. Career: 16,203 runs, 32 hundreds (28 before 2023 → 4 since).
+![Overview](Screenshots/1.OVERVIEW.svg)
 
-## Calculations (formula → headline result)
-| Calculation | Formula | Result (before 2023 → 2023–2026) |
-|---|---|---|
-| Batting average | runs ÷ (innings − not-outs) | Test 49.26 → 30.45 · ODI 59.79 → 40.78 · T20I 41.42 → 33.54 |
-| Strike rate (SR) | 100 × runs ÷ balls | Test 54.94 → 58.17 · ODI 89.74 → 79.57 · T20I 127.81 → 128.60 |
-| % change | (2023–2026 − before) ÷ before × 100 | Avg: Test −38.2%, ODI −31.8%, T20I −19.0% · SR: +5.9%, −11.3%, +0.6% |
-| Conversion % | 100s ÷ (100s + 50s) × 100 | All 26.4% → 10.5% · ODI 43.6% → 15.8% · Test 25.7% → 0% (0/9) |
-| Fifty-plus % | (100s + 50s) ÷ innings × 100 | Test 42.2% → 21.4% · ODI 43.3% → 34.5% · T20I 34.0% → 23.8% |
-| Balls / innings | balls ÷ innings | Test 79.9 → 49.9 (−37.6%) · ODI 57.7 → 47.5 · T20I 27.9 → 23.0 |
-| Dot % / Rotation % | dots ÷ balls · (1s+2s+3s) ÷ balls | ODI dots 46.6% → 55.1% (+8.5 pp) · rotation 44.3% → 36.0% |
-| Non-boundary SR | 100 × non-boundary runs ÷ non-boundary balls | ODI 57.2 → 46.7 (−18.3%) |
-| Balls per boundary | balls ÷ (4s + 6s) | ODI 11.0 → 11.2 — flat, **not** the problem |
-| Dismissal share | type ÷ all dismissals × 100 | Bowled+LBW: Test 32.4% → 37.5%, ODI 30.3% → 36.2%, T20I 20.3% → 32.4% |
-| Duck % / Under-30 % | count ÷ innings × 100 | T20I ducks 4.3% → 11.9% · ODI under-30 34.1% → 52.9% |
-| First-10 out % | out ≤10 balls ÷ innings × 100 | T20I 25.0% → 31.0% · Test/ODI starts stable |
-| Balls / dismissal (survival) | balls ÷ dismissals | Test 89.7 → 52.4 (−41.6%) · ODI 66.6 → 51.3 (−23.1%) · T20I 32.4 → 26.1 (−19.5%) |
-| Rolling-10 average | runs ÷ dismissals, last 10 innings | ODI end-2022 93.0 → latest 42.1 · Test 62.0 → 44.9 · T20I 21.5 → 34.8 |
-| Median score | middle innings score | Test 30.0 → 24.0 · ODI 40.5 → 29.0 · T20I 30.5 → 24.5 |
+**▶ Live dashboard:** https://haris2969.github.io/haris-ali-paracha-portfolio/babar-azam-lost-in-form.html
 
-pp = percentage points. Era averages/SR from official yearly aggregates; dot/rotation/dismissal/score figures from Cricsheet ball-by-ball.
+## Project Objective
+
+The objective of this project is to diagnose, with data, why Babar Azam has been out of form since 2023 — separating survival, tempo, strike rotation, dismissal patterns and conversion — and to give clear, measurable improvement targets.
+
+## Dashboard Preview
+
+| Overview | Problem Areas |
+|---|---|
+| ![Overview](Screenshots/1.OVERVIEW.svg) | ![Problem Areas](powerbi-pack/preview/page4-problem-areas.png) |
+
+Power BI report page previews (design previews rendered from the Power BI pack, not Power BI Desktop screenshots) are in `powerbi-pack/preview/`.
+
+## Project Overview
+
+Career: **16,203 international runs, 32 hundreds** (28 before 2023 → 4 since). The dashboard compares **before 2023 vs 2023–2026** with 39 charts, working format/era slicers, exact-value tooltips, a rolling-form drill, a 14-metric era scorecard and a data-quality panel.
+
+| Dashboard Page | Description |
+|---|---|
+| **Overview** | Era KPIs, before/after split, format slicers |
+| **Analysis** | Yearly trends, dismissal mix, rotation, conversion, survival |
+| **Insights** | Analyst diagnosis in English, problem areas, improvement plan |
+| **Problem Areas** | Evidence, severity and fix for each issue |
+
+## Business Questions
+
+1. Where exactly is Babar Azam lacking since 2023, format by format?
+2. Is the problem tempo, survival, strike rotation or conversion?
+3. Which dismissal types have increased, and what do they expose?
+4. Is he weak against spin, as commonly claimed?
+5. What numeric targets would show the form is back?
+
+## Key Performance Indicators (KPIs)
+
+| KPI | Before 2023 | 2023–2026 | Change |
+|---|---:|---:|---:|
+| Test average | 49.26 | 30.45 | −38.2% |
+| ODI average | 59.79 | 40.78 | −31.8% |
+| T20I average | 41.42 | 33.54 | −19.0% |
+| Test strike rate | 54.94 | 58.17 | +5.9% |
+| ODI dot-ball % | 46.6% | 55.1% | +8.5 pp |
+| Conversion (100s ÷ 50+ scores) | 26.4% | 10.5% | −15.9 pp |
+| Test hundreds since Dec 2022 | — | 0 (9 fifties) | — |
 
 ## Key Findings
-1. **Test — survival broke, tempo rose.** Avg −38.2%, SR +5.9%; innings die at balls 51–100 (31.0% of innings end there, was 12.0%). Fix: wicket preservation.
-2. **ODI — rotation collapsed.** Dots +8.5 pp, singles 37.4% → 30.2%, non-boundary SR −18.3%, boundary frequency flat. Fix: singles first.
-3. **Stumps exposed, all formats.** Bowled+LBW up everywhere (table above); ODI bowled alone 15.8% → 25.5%, stumpings 0 → 5. Fix: protect middle-and-leg.
-4. **Conversion died.** 26.4% → 10.5%; no Test hundred since Dec 2022. Fix: reset routine at 50.
-5. **T20I — start risk, tempo intact.** Ducks ×2.7, out ≤10 balls 31.0%, SR flat ~128. Fix: low-risk first 10 balls.
 
-**Not the problem:** boundary frequency, T20I tempo, Test SR, career Test batting vs spin (54.17 vs pace 38.61).
+### 1. Tests — Survival Broke, Tempo Rose
+Average fell 49.26 → 30.45 while strike rate rose 54.94 → 58.17. He has not become slower — he is getting out earlier. Innings die at balls 51–100.
 
-## Targets
-Test bowled+LBW under 30% · ODI dots under 48%, non-boundary SR 55+ · conversion 25%+ · T20I ducks under 5%.
+### 2. ODIs — Strike Rotation Collapsed
+Dot balls 46.6% → 55.1%, singles 37.4% → 30.2%, non-boundary strike rate 57.2 → 46.7, while boundary frequency stayed flat. Spin stops him (strike rate 68.45 against it); it does not dismiss him.
 
-## Deliverables
-- `babar-azam-form-analysis.html` — 39 SVG charts, 8 KPI cards, sticky format/era slicers (dim/hide + table highlight), exact-value hover/keyboard tooltips, rolling-form toggle (average/SR × 5/10/20 innings), 14-metric era scorecard table with % change, phase-survival + median/IQR charts, data-quality panel, short diagnosis letter. Mobile-verified (no horizontal overflow), contrast ≥5.9:1. Rebuild: `build_dashboard_v4.py`.
-- `powerbi-pack/` — theme, DAX (61 measures total in PBIP), 7 preview pages + model diagram.
-- `powerbi-pbip/` + `BabarAzamLostInForm-PBIP.zip` — 7 pages, 35 chart visuals, 12 cards, 2 slicers; EraMetrics 114 rows; 61 DAX measures (42 _Measures + 19 EraMetrics). Validated with Microsoft `powerbi-report-author` CLI (`@microsoft/powerbi-report-authoring-cli`): **succeeded, 0 errors, 0 warnings**.
-- `babar-azam-summary.xlsx` — 10 sheets, 19 native charts, live % -change formulas (Era_Scorecard), rolling-form data + charts, phase survival, data-quality sheet.
-- Screenshots: `babar-azam-dashboard-preview.png` (desktop), `babar-azam-dashboard-preview-mobile.png`.
+### 3. Stumps Exposed in Every Format
+Bowled + LBW (leg before wicket) dismissals rose everywhere: Tests 32.4% → 37.5%, T20Is 20.3% → 32.4%; ODI bowled alone 15.8% → 25.5%.
 
-## Method, sources, limits
-Official yearly aggregates (`babar-azam-verified-aggregates.csv`, checked 30 Dec 2026) + Cricsheet ball-by-ball (`data-ballbyball/`, 19,999 deliveries; Test 100% coverage, ODI 95.6% of runs, T20I 98.9% — Afghanistan matches withheld by Cricsheet). No swing/footwork claims (tracking data not shown). Small-sample years spike (T20I 2016, ODI 2020) — era calculations are the verdict. Glossary: SR = strike rate · LBW = leg before wicket · duck = out for 0 · dot ball = no run scored.
+### 4. Conversion Died
+Overall conversion 26.4% → 10.5%; no Test hundred since December 2022 despite nine fifties.
 
+### 5. "Weak Against Spin" Is False
+Career Test average against spin is 54.17 vs 38.61 against pace. Pace dismisses him early (29.71 against pace since 2024).
 
-## Live dashboard
+## Business Recommendations
 
-▶ https://haris2969.github.io/haris-ali-paracha-portfolio/babar-azam-lost-in-form.html
+- Protect the stumps early against pace; target Test bowled+LBW under 30%.
+- Rotate strike first in ODIs: dot balls under 48%, non-boundary strike rate 55+.
+- Reset routine at fifty; conversion back to 25%+.
+- Low-risk first 10 balls in T20Is; ducks under 5%.
 
-Publisher: Haris Ali Paracha. Portfolio project using public data — not client work.
+## Known Issues and Next Steps
+
+| # | Issue | Evidence | Suggested Improvement |
+|---|---|---|---|
+| 1 | No swing/footwork tracking in public data | Inswing/outswing/footwork percentages are not claimed | Add ball-tracking data if it becomes available |
+| 2 | Cricsheet excludes Afghanistan matches | ODI ball-by-ball covers 95.6% of runs | Era averages use official aggregates |
+| 3 | Small-sample years spike | T20I 2016, ODI 2020 | Era calculations are the verdict |
+
+## Tools & Technologies
+
+- **Microsoft Power BI Desktop:** Dashboard development and interactive visualisations (PBIP project, 7 pages, 61 DAX measures).
+- **DAX:** Era averages, strike rates, conversion, survival and rolling-form measures.
+- **Power Query and Data Model:** Star schema in `powerbi-pack/star-schema.md`.
+- **Excel:** Workbook with 10 sheets, 19 native charts and live formulas.
+- **Git and GitHub:** Version control, project management, and documentation.
+
+## Repository Structure
+
+```text
+babar-azam-lost-in-form/
+│
+├── README.md
+├── index.html (live dashboard)
+│
+├── PowerBI/
+│   └── README.md (how to open the PBIP project / zip)
+├── powerbi-pbip/ (Power BI project — open in Power BI Desktop)
+├── powerbi-pack/ (theme, DAX, Power Query steps, page previews)
+│
+├── Documentation/
+│   └── Case-Study.md
+├── Screenshots/
+│   └── 1.OVERVIEW.svg
+└── live-dashboard/
+    └── index.html
+```
+
+## How to Use
+
+1. Open the live dashboard link above, or download `BabarAzamLostInForm-PBIP.zip` from this repository.
+2. Install and open [Microsoft Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop).
+3. Unzip and open the `.pbip` project file, then Refresh. Save As → `.pbix` if you need a PBIX.
+4. Use the format/era slicers and hover tooltips to explore.
+5. Excel alternative: open `babar-azam-summary.xlsx` — the first sheet links to the live dashboard.
+
+## Project Documentation
+
+- [Case Study](Documentation/Case-Study.md)
+- [Power BI Guide](PowerBI/README.md)
+- [Cleaning Log](cleaning-log.md)
+
+*Portfolio project using public data — not a paid client engagement. Publisher: Haris Ali Paracha.*
+
+---
+
+**Project:** LOST IN FORM — Babar Azam Performance Analysis  
+**Tool:** Microsoft Power BI  
+**Author:** Haris Ali Paracha  
+**GitHub:** [Haris2969](https://github.com/Haris2969)
